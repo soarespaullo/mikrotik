@@ -35,9 +35,18 @@ Este passo atualiza o sistema operacional do roteador.
 
 2.  Clique no botão **Check For Updates**.
 
-3.  Em **Channel**, selecione o canal desejado (Recomendado: `Long Term`).
+3. Na janela que abrir, configure os parâmetros de busca:
+* **Channel:** Selecione o canal desejado *(Recomendado: `long-term` ou `stable`)*.
 
-4.  Clique em **Download & Install**.
+* **Mode:** Mantenha em **HTTPS** para garantir uma conexão criptografada com os servidores da MikroTik.
+
+* **Check Certificate:** Mantenha em **Yes** para validar a autenticidade do servidor durante o download.
+
+* **IP Version:** Deixe em **Auto** (ou selecione IPv4/IPv6 conforme a rede do equipamento).
+
+4. No menu lateral direito (em **Actions**), clique em **Check For Updates** para buscar a versão.
+
+5. Assim que a nova versão for listada, clique em **Download & Install** (o roteador irá reiniciar automaticamente para concluir).
 
 {: .warning }
 > O roteador irá baixar os arquivos e reiniciar automaticamente. A rede ficará fora do ar por cerca de 1 a 2 minutos.
