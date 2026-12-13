@@ -36,13 +36,13 @@ Este passo atualiza o sistema operacional do roteador.
 2.  Clique no botão **Check For Updates**.
 
 3. Na janela que abrir, configure os parâmetros de busca:
-* **Channel:** Selecione o canal desejado *(Recomendado: `long-term` ou `stable`)*.
+   * **Channel:** Selecione o canal desejado *(Recomendado: `long-term` ou `stable`)*.
 
-* **Mode:** Mantenha em **HTTPS** para garantir uma conexão criptografada com os servidores da MikroTik.
+   * **Mode:** Mantenha em **HTTPS** para garantir uma conexão criptografada com os servidores da MikroTik.
 
-* **Check Certificate:** Mantenha em **Yes** para validar a autenticidade do servidor durante o download.
+   * **Check Certificate:** Mantenha em **Yes** para validar a autenticidade do servidor durante o download.
 
-* **IP Version:** Deixe em **Auto** (ou selecione IPv4/IPv6 conforme a rede do equipamento).
+   * **IP Version:** Deixe em **Auto** (ou selecione IPv4/IPv6 conforme a rede do equipamento).
 
 4. No menu lateral direito (em **Actions**), clique em **Check For Updates** para buscar a versão.
 
