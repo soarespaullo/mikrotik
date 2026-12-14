@@ -11,17 +11,17 @@ last_modified_date: 2026-12-14 10:15
 O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **RouterOS** do zero via rede (**PXE/Etherboot**). Deve ser usado quando o roteador não inicia, está com o sistema corrompido, em loop de boot ou com senha de acesso perdida.
 
 {: .important }
-> O Netinstall formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados permanentemente (a menos que você marque a opção "Keep old configuration", que não funciona se a senha foi perdida ou o sistema estiver corrompido).
+>O **Netinstall** formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados **permanentemente** — a menos que você tenha um [**backup externo**](https://soarespaullo.github.io/mikrotik/docs/manutencao/backup/) prévio (arquivo .backup ou export .rsc salvo fora do equipamento).
 
 ## 📋 Pré-requisitos
 
 *  **PC com Windows** (ou Linux via `netinstall-cli`) com permissão de Administrador.
 
-*  **Cabo de rede Ethernet** conectado diretamente entre o PC e a **porta Ether1** (ou porta marcada como *Boot* / *Internet*) do MikroTik.
+*  **Cabo de rede Ethernet** conectado diretamente entre o PC e a **porta ether1** (ou porta marcada como *Boot* / *Internet*) do MikroTik.
 
 *  **Pacote principal do RouterOS** (`.npk`) correspondente à arquitetura exata do equipamento (ex.: `arm`, `arm64`, `mmips`, `mipsbe`), baixado em [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 
-*  **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de [**downloads da MikroTik**](https://mikrotik.com/download){: target="_blank" }.
+*  **Utilitário Netinstall** (mesma versão ou superior ao **RouterOS** que será instalado), também disponível na página de [**downloads da MikroTik**](https://mikrotik.com/download){: target="_blank" }.
 
 ## 💻 Preparar o Windows (Firewall e IP Fixo)
 
@@ -39,7 +39,7 @@ Desative temporariamente o **Firewall** do **Windows** e qualquer **antivírus**
 
 ## 🌐 Configurar o Netinstall no PC:
 
-Extraia o arquivo do Netinstall, clique com o botão direito e selecione **Executar como Administrador**.
+Extraia o arquivo do **Netinstall**, clique com o botão direito e selecione **Executar como Administrador**.
 
 1.  Clique no botão **Net booting**.
 
