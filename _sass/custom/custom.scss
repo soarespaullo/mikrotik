@@ -1,0 +1,42 @@
+// Blocos de código em estilo terminal escuro
+div.highlighter-rouge,
+figure.highlight {
+  background-color: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  margin: 1rem 0;
+
+  pre.highlight,
+  code {
+    background-color: #1e1e2e !important;
+    color: #cdd6f4;
+    font-size: 0.9em;
+  }
+
+  // Comentários (# ...)
+  .c, .c1, .cm {
+    color: #6c7086;
+    font-style: italic;
+  }
+
+  // Strings e argumentos
+  .s, .s1, .s2 {
+    color: #a6e3a1;
+  }
+
+  // Botão de copiar visível no fundo escuro
+  button {
+    background-color: #313244;
+    color: #cdd6f4;
+    border-radius: 4px;
+  }
+}
+
+// Código inline (`comando`) no meio do texto
+p code, li code, td code {
+  background-color: #eef1f6;
+  color: #c7254e;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}
