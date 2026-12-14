@@ -9,7 +9,7 @@ last_modified_date: 2026-12-14 14:34
 
 # 🐧 Guia: Netinstall no Linux (`netinstall-cli`)
 
-O **`netinstall-cli`** é a versão de linha de comando do **Netinstall** para Linux, com funções equivalentes ao utilitário gráfico do Windows. Ele exige privilégios de `root` (`sudo`) para manipular interfaces e responder a requisições **BOOTP/Etherboot**.
+O **netinstall-cli** é a versão de linha de comando do **Netinstall** para Linux, com funções equivalentes ao utilitário gráfico do Windows. Ele exige privilégios de `root` (`sudo`) para manipular interfaces e responder a requisições **BOOTP/Etherboot**.
 
 {: .important }
 > O uso de `-e` aplica configuração vazia após formatar o dispositivo, apagando configurações, scripts, certificados e arquivos locais. Se você não tem acesso ao roteador, a instalação limpa é o caminho indicado — tenha um backup externo (`.backup` ou `.rsc`) salvo fora do equipamento caso queira reaplicar depois.
@@ -18,17 +18,16 @@ O **`netinstall-cli`** é a versão de linha de comando do **Netinstall** para L
 
 *  **Sistema Linux** com permissão `sudo` ou `root`.
 *  **Cabo de rede Ethernet** conectado diretamente entre a interface de rede do Linux e a **porta Ether1** (ou porta de boot/internet do modelo).
-*  **Pacotes do RouterOS (`.npk`)** correspondentes à arquitetura exata do equipamento (`arm`, `arm64`, `mmips`, `mipsbe`, `x86_64`, etc.), baixados em [mikrotik.com/download](https://mikrotik.com/download).
-*  **Pacote do Netinstall para Linux** (`netinstall-[VERSION].tar.gz`) da mesma versão ou superior ao RouterOS que será instalado.
+*  **Pacotes do RouterOS (`.npk`)** correspondentes à arquitetura exata do equipamento (`arm`, `arm64`, `mmips`, `mipsbe`, `x86_64`, etc.), baixados em [**mikrotik.com/download**](https://mikrotik.com/download).
+*  **Pacote do Netinstall para Linux** (`netinstall-[VERSION].tar.gz`) da mesma versão ou superior ao **RouterOS** que será instalado.
 
 ## 💻 1. Baixar e Extrair o Netinstall
 
-Baixe o pacote do Netinstall para Linux e o arquivo `.npk` do RouterOS correspondente à arquitetura do roteador:
+Baixe o pacote do Netinstall para Linux e o arquivo `.npk` do **RouterOS** correspondente à arquitetura do roteador:
 
 ```bash
 wget [https://download.mikrotik.com/routeros/](https://download.mikrotik.com/routeros/)[VERSION]/netinstall-[VERSION].tar.gz
 tar -xzf netinstall-[VERSION].tar.gz
-
 ```
 
 *Verificação:* O comando `ls` dentro da pasta extraída exibe o binário `netinstall-cli`.
@@ -40,10 +39,9 @@ Atribua um IP estático na interface conectada ao MikroTik (substitua `eth0` pel
 ```bash
 sudo ip addr add 192.168.88.2/24 dev eth0
 sudo ip link set eth0 up
-
 ```
-
-*(Dica: evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).*
+{: .tip}
+> Evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).
 
 *Verificação:* `ip addr show dev eth0` exibe `192.168.88.2/24` e o estado `UP`.
 
@@ -53,7 +51,6 @@ Execute o `netinstall-cli` informando a interface (`-i`), saída detalhada (`-v`
 
 ```bash
 sudo ./netinstall-cli -i eth0 -v -e routeros-[VERSION]-[architecture].npk
-
 ```
 
 * **`-e`:** Inicia o dispositivo com configuração vazia (`Will apply empty config`). Para manter a configuração existente (quando houver acesso), omita a flag `-e`.
@@ -76,7 +73,7 @@ Com o cabo já conectado na **Ether1** e na interface do Linux:
 
 O `netinstall-cli` formata o equipamento, envia os pacotes, reinicia o roteador e encerra automaticamente:
 
-```text
+```bash
 Version: 7.25.2(2026-11-20 11:41:11)
 Will apply empty config
 Waiting for Link-UP on eth0
@@ -90,18 +87,12 @@ Sending packages to device 02:00:00:00:00:01
 Packages sent to device 02:00:00:00:00:01
 Rebooting device 02:00:00:00:00:01
 Successfully finished installing device 02:00:00:00:00:01
-
 ```
 
 Confira a arquitetura exibida na linha `Received a BOOTP request...` — ela confirma qual arquitetura o hardware exige. Após o reboot, acesse via Winbox (aba **Neighbors**) ou SSH/MAC-Telnet e, se quiser, remova o IP temporário da interface no Linux:
 
 ```bash
 sudo ip addr del 192.168.88.2/24 dev eth0
-
 ```
 
 *Verificação:* O roteador conclui o boot e aparece disponível na rede com a versão instalada do RouterOS.
-
-```
-
-```
