@@ -77,7 +77,7 @@ Muitos administradores esquecem este passo. Ele atualiza o chip da placa-mãe do
 
 Se o roteador não tiver acesso à internet, você pode atualizar manualmente:
 
-1. **Verifique a arquitetura do roteador:** no Winbox, vá em **System ➔ Resources** e confira o campo **Architecture Name** (ex.: `arm`, `arm64`, `mmips`, `mipsbe`, `x86`).
+1. Verifique a arquitetura do roteador: no Winbox, vá em **System ➔ Resources** e confira o campo **Architecture Name** (ex.: `arm`, `arm64`, `mmips`, `mipsbe`, `x86`).
 
 2. Baixe o arquivo `.npk` correspondente à arquitetura do seu roteador no site oficial [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 
