@@ -21,7 +21,7 @@ O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **Rou
 
 *  **Pacote principal do RouterOS** (`.npk`) correspondente à arquitetura exata do equipamento (ex.: `arm`, `arm64`, `mmips`, `mipsbe`), baixado em [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 
-*  **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de downloads da MikroTik.
+*  **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de [**downloads da MikroTik**](https://mikrotik.com/download){: target="_blank" }.
 
 ## 💻 Preparar o Windows (Firewall e IP Fixo)
 
@@ -34,8 +34,8 @@ Desative temporariamente o **Firewall** do **Windows** e qualquer **antivírus**
 *  **Gateway:** `192.168.88.1`
 
 {: .tip }
-> (Desative interfaces Wi-Fi ou VPN no PC durante o processo para evitar conflito de rota).
-> *Verification:* A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
+> Desative interfaces Wi-Fi ou VPN no PC durante o processo para evitar conflito de rota.
+> A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
 
 ## 🌐 Configurar o Netinstall no PC:
 
