@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "🪟 Windows"
+title: "🪟 Netinstall no Windows"
 parent: "🚑 Netinstall (Recuperação de Sistema)"
 grand_parent: "🛠️ Manutenção"
 nav_order: 1
