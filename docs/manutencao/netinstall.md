@@ -8,11 +8,10 @@ last_modified_date: 2026-12-14 10:15
 
 ## 🚑 Netinstall (Recuperação de Sistema)
 
-O **Netinstall** é a ferramenta oficial da MikroTik para reinstalar o RouterOS do zero via rede (PXE/Etherboot). Deve ser usado quando o roteador não inicia, está com o sistema corrompido, em loop de boot ou com senha de acesso perdida.
+O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **RouterOS** do zero via rede (**PXE/Etherboot**). Deve ser usado quando o roteador não inicia, está com o sistema corrompido, em loop de boot ou com senha de acesso perdida.
 
-Perda Total de Configurações
-
-O Netinstall formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados permanentemente (a menos que você marque a opção "Keep old configuration", que não funciona se a senha foi perdida ou o sistema estiver corrompido).
+{: .important }
+> O Netinstall formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados permanentemente (a menos que você marque a opção "Keep old configuration", que não funciona se a senha foi perdida ou o sistema estiver corrompido).
 
 ## 📋 Pré-requisitos
 
@@ -24,7 +23,7 @@ O Netinstall formata a memória interna do roteador. Todas as configurações, s
 
 -   **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de downloads da MikroTik.
 
-**1.Preparar o Windows (Firewall e IP Fixo):**2 min.
+## 💻 Preparar o Windows (Firewall e IP Fixo)
 
 Desative temporariamente o Firewall do Windows e qualquer antivírus de terceiros (eles bloqueiam o protocolo BOOTP/PXE). Em seguida, configure um IP estático na placa de rede Ethernet do PC:
 
@@ -38,7 +37,7 @@ Desative temporariamente o Firewall do Windows e qualquer antivírus de terceiro
 
     *Verification:* A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
 
-**2.Configurar o Netinstall no PC:**2 min.
+## 🌐 Configurar o Netinstall no PC:
 
 Extraia o arquivo do Netinstall, clique com o botão direito e selecione **Executar como Administrador**.
 
@@ -52,7 +51,7 @@ Extraia o arquivo do Netinstall, clique com o botão direito e selecione **Execu
 
     *Verification:* O arquivo `routeros-X.XX.X-arch.npk` aparece listado na janela principal do Netinstall e pode ser marcado.
 
-**3.Colocar o MikroTik em Modo Etherboot:**1 min.
+## 🔌 Colocar o MikroTik em Modo Etherboot:
 
 Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet do PC:
 
@@ -66,7 +65,8 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 
     *Verification:* O roteador aparece listado na caixa **Routers/Drives** no canto superior esquerdo do Netinstall com o MAC Address e o modelo.
 
-**4.Instalar o Sistema:**3 min.
+## 🔄 Instalar o Sistema:
+
 1.  Clique sobre o roteador listado em **Routers/Drives** para selecioná-lo.
 
 2.  Marque a caixa ao lado do pacote `routeros` (e pacotes extras, como `wifi-qcom`, se aplicável).
@@ -77,8 +77,6 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 
     *Verification:* A barra de progresso avança até `Installation finished successfully` e o botão **Reboot** aparece habilitado.
 
-**5.Finalizar e Acessar o Roteador:**2 min.
+## 🎛️ Finalizar e Acessar o Roteador:
 
 Clique em **Reboot** no Netinstall (ou desconecte e reconecte a energia do roteador). Aguarde cerca de 1 minuto para o primeiro boot, abra o Winbox e acesse pela aba **Neighbors** usando o usuário `admin` e senha em branco (ou a senha padrão impressa na etiqueta do equipamento, nos modelos mais novos).
-
-*Verification:* O Winbox conecta normalmente e exibe a tela inicial de configuração padrão (*RouterOS Default Configuration*).
