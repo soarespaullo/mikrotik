@@ -63,7 +63,7 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 
 4.  Continue segurando até o LED **ACT / USR** acender fixo, piscar e finalmente **apagar** (leva cerca de 15 a 25 segundos). Só então solte o botão.
 
-{: .tip }
+{: .note }
 > O roteador aparece listado na caixa **Routers/Drives** no canto superior esquerdo do Netinstall com o MAC Address e o modelo.
 
 ## 🔄 Instalar o Sistema:
@@ -75,9 +75,12 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 3.  *(Opcional)* Deixe **Keep old configuration** desmarcado para uma instalação limpa de fábrica.
 
 4.  Clique no botão **Install**.
-
-    *Verification:* A barra de progresso avança até `Installation finished successfully` e o botão **Reboot** aparece habilitado.
+   
+{: .note }
+> A barra de progresso avança até `Installation finished successfully` e o botão **Reboot** aparece habilitado.
 
 ## 🎛️ Finalizar e Acessar o Roteador:
 
-Clique em **Reboot** no Netinstall (ou desconecte e reconecte a energia do roteador). Aguarde cerca de 1 minuto para o primeiro boot, abra o Winbox e acesse pela aba **Neighbors** usando o usuário `admin` e senha em branco (ou a senha padrão impressa na etiqueta do equipamento, nos modelos mais novos).
+1. Clique em **Reboot** no **Netinstall** (ou desconecte e reconecte a energia do roteador). 
+
+2. Aguarde cerca de 1 minuto para o primeiro boot, abra o **Winbox** e acesse pela aba **Neighbors** usando o usuário admin e senha em branco (ou a senha padrão impressa na etiqueta do equipamento, nos modelos mais novos)
