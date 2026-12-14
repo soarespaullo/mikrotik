@@ -25,7 +25,7 @@ O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **Rou
 
 ## 💻 Preparar o Windows (Firewall e IP Fixo)
 
-Desative temporariamente o Firewall do Windows e qualquer antivírus de terceiros (eles bloqueiam o protocolo BOOTP/PXE). Em seguida, configure um IP estático na placa de rede Ethernet do PC:
+Desative temporariamente o **Firewall** do **Windows** e qualquer **antivírus** de terceiros (eles bloqueiam o protocolo **BOOTP/PXE**). Em seguida, configure um **IP estático** na **placa de rede** Ethernet do PC:
 
 *  **IP:** `192.168.88.2`
 
@@ -33,9 +33,9 @@ Desative temporariamente o Firewall do Windows e qualquer antivírus de terceiro
 
 *  **Gateway:** `192.168.88.1`
 
-    *(Dica: desative interfaces Wi-Fi ou VPNs no PC durante o processo para evitar conflito de rota).*
-
-    *Verification:* A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
+{: .tip }
+> (Desative interfaces Wi-Fi ou VPN no PC durante o processo para evitar conflito de rota).
+> *Verification:* A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
 
 ## 🌐 Configurar o Netinstall no PC:
 
@@ -63,7 +63,8 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 
 4.  Continue segurando até o LED **ACT / USR** acender fixo, piscar e finalmente **apagar** (leva cerca de 15 a 25 segundos). Só então solte o botão.
 
-    *Verification:* O roteador aparece listado na caixa **Routers/Drives** no canto superior esquerdo do Netinstall com o MAC Address e o modelo.
+{: .tip }
+> O roteador aparece listado na caixa **Routers/Drives** no canto superior esquerdo do Netinstall com o MAC Address e o modelo.
 
 ## 🔄 Instalar o Sistema:
 
