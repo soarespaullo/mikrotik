@@ -6,7 +6,7 @@ nav_order: 10
 last_modified_date: 2026-12-14 10:15
 ---
 
-## 🚑 Netinstall (Recuperação de Sistema)
+# 🚑 Guia: Netinstall (Recuperação de Sistema)
 
 O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **RouterOS** do zero via rede (**PXE/Etherboot**). Deve ser usado quando o roteador não inicia, está com o sistema corrompido, em loop de boot ou com senha de acesso perdida.
 
