@@ -13,3 +13,6 @@ Escolha o sistema operacional do computador que você vai usar para realizar a r
 
 * [🪟 Netinstall no Windows](windows.md)
 * [🐧 Netinstall no Linux (`netinstall-cli`)](linux.md)
+
+- [🪟 Netinstall no Windows]({% link docs/manutencao/netinstall/windows.md %})
+- [🐧 Netinstall no Linux CLI]({% link docs/manutencao/netinstall/linux.md %})
