@@ -11,7 +11,7 @@ last_modified_date: 2026-12-14 10:15
 O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **RouterOS** do zero via rede (**PXE/Etherboot**). Deve ser usado quando o roteador não inicia, está com o sistema corrompido, em loop de boot ou com senha de acesso perdida.
 
 {: .important }
->O **Netinstall** formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados **permanentemente** — a menos que você tenha um [**backup externo**](https://soarespaullo.github.io/mikrotik/docs/manutencao/backup/) prévio (arquivo .backup ou export .rsc salvo fora do equipamento).
+>O **Netinstall** formata a memória interna do roteador. Todas as configurações, scripts, certificados e arquivos salvos localmente serão apagados **permanentemente** — a menos que você tenha um [**backup externo**](https://soarespaullo.github.io/mikrotik/docs/manutencao/backup/){: target="_blank" } prévio (arquivo .backup ou export .rsc salvo fora do equipamento).
 
 ## 📋 Pré-requisitos
 
@@ -37,7 +37,7 @@ Desative temporariamente o **Firewall** do **Windows** e qualquer **antivírus**
 > Desative interfaces Wi-Fi ou VPN no PC durante o processo para evitar conflito de rota.
 > A placa Ethernet aparece como ativa (mesmo com cabo desconectado ou sem internet) e responde ao ping no próprio IP `192.168.88.2`.
 
-## 🌐 Configurar o Netinstall no PC:
+## 🌐 Configurar o Netinstall no PC
 
 Extraia o arquivo do **Netinstall**, clique com o botão direito e selecione **Executar como Administrador**.
 
@@ -49,9 +49,10 @@ Extraia o arquivo do **Netinstall**, clique com o botão direito e selecione **E
 
 4.  Em **Packages**, clique em **Browse** e selecione a pasta onde está o arquivo `.npk` baixado.
 
-    *Verification:* O arquivo `routeros-X.XX.X-arch.npk` aparece listado na janela principal do Netinstall e pode ser marcado.
+{: .note }
+> O arquivo `routeros-X.XX.X-arch.npk` aparece listado na janela principal do **Netinstall** e pode ser marcado.
 
-## 🔌 Colocar o MikroTik em Modo Etherboot:
+## 🔌 Colocar o MikroTik em Modo Etherboot
 
 Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet do PC:
 
@@ -66,7 +67,7 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 {: .note }
 > O roteador aparece listado na caixa **Routers/Drives** no canto superior esquerdo do Netinstall com o MAC Address e o modelo.
 
-## 🔄 Instalar o Sistema:
+## 🔄 Instalar o Sistema
 
 1.  Clique sobre o roteador listado em **Routers/Drives** para selecioná-lo.
 
@@ -79,7 +80,7 @@ Com o cabo de rede já conectado na **Ether1** do roteador e na placa Ethernet d
 {: .note }
 > A barra de progresso avança até `Installation finished successfully` e o botão **Reboot** aparece habilitado.
 
-## 🎛️ Finalizar e Acessar o Roteador:
+## 🎛️ Finalizar e Acessar o Roteador
 
 1. Clique em **Reboot** no **Netinstall** (ou desconecte e reconecte a energia do roteador). 
 
