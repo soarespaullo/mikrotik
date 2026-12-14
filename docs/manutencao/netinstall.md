@@ -19,9 +19,9 @@ O **Netinstall** é a ferramenta oficial da **MikroTik** para reinstalar o **Rou
 
 *  **Cabo de rede Ethernet** conectado diretamente entre o PC e a **porta Ether1** (ou porta marcada como *Boot* / *Internet*) do MikroTik.
 
-*  **Pacote principal do RouterOS** (`.npk`) correspondente à arquitetura exata do equipamento (ex.: `arm`, `arm64`, `mmips`, `mipsbe`), baixado em **[mikrotik.com/download](https://www.google.com/search?q=https%3A%2F%2Fmikrotik.com%2Fdownload)**.
+*  **Pacote principal do RouterOS** (`.npk`) correspondente à arquitetura exata do equipamento (ex.: `arm`, `arm64`, `mmips`, `mipsbe`), baixado em [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 
--   **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de downloads da MikroTik.
+*  **Utilitário Netinstall** (mesma versão ou superior ao RouterOS que será instalado), também disponível na página de downloads da MikroTik.
 
 ## 💻 Preparar o Windows (Firewall e IP Fixo)
 
