@@ -3,7 +3,7 @@ layout: default
 title: "🆙 Atualização do Sistema"
 parent: "🛠️ Manutenção"
 nav_order: 5
-last_modified_date: 2026-12-13 15:40
+last_modified_date: 2026-12-15 09:40
 ---
 
 # 🆙 Guia: Atualização do Sistema (RouterOS & Firmware)
@@ -77,13 +77,18 @@ Muitos administradores esquecem este passo. Ele atualiza o chip da placa-mãe do
 
 Se o roteador não tiver acesso à internet, você pode atualizar manualmente:
 
-1.  Baixe o arquivo `.npk` correspondente à arquitetura do seu roteador (ex: `arm64`, `mmips`, `mipsbe`) no site oficial [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
+1. **Verifique a arquitetura do roteador:** no Winbox, vá em **System ➔ Resources** e confira o campo **Architecture Name** (ex.: `arm`, `arm64`, `mmips`, `mipsbe`, `x86`).
 
-2.  Abra o Winbox e vá em **Files**.
+2. Baixe o arquivo `.npk` correspondente à arquitetura do seu roteador no site oficial [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 
-3.  Arraste o arquivo baixado do seu PC para dentro da janela **Files** do Winbox.
+3. Abra o **Winbox** e vá em **Files**.
 
-4.  Vá em **System → Reboot**. O roteador identificará o arquivo e atualizará sozinho durante a reinicialização.
+4. Arraste o arquivo `.npk` baixado do seu PC para dentro da janela **Files** do **Winbox** (e aguarde o upload terminar sem apagar ou alterar o nome do arquivo).
+
+5. Vá em **System ➔ Reboot** e confirme. O roteador aplicará o pacote automaticamente durante a reinicialização.
+
+{: .important }
+> Certifique-se de que o arquivo `.npk` seja da mesma versão (ou versão compatível) dos demais pacotes instalados em **System ➔ Packages**, e evite reiniciar o equipamento durante o processo de gravação.
 
 ---
 
