@@ -6,7 +6,7 @@ nav_order: 7
 last_modified_date: 2026-12-15 16:45
 ---
 
-# 📌 IP Estático (Reserva por MAC e Configuração Fixa)
+# 📌 Guia: IP Estático (Reserva por MAC e Configuração Fixa)
 
 Em redes empresariais, deixar o IP estático garante que **impressoras de rede**, **servidores locais**, **DVRs/NVRs**, **relógios de ponto** ou o **próprio MikroTik** mantenham sempre o mesmo endereço.
 
@@ -15,7 +15,7 @@ Existem duas formas de fazer isso:
 2. **IP Fixo direto no dispositivo:** você configura o IP, máscara, gateway e DNS manualmente na placa de rede do equipamento (fora da faixa dinâmica do DHCP para evitar conflito).
 
 {: .tip }
-> Se o seu servidor DHCP entrega IPs a partir de `10.220.0.100`, deixe os endereços iniciais (ex.: `10.220.0.10` a `10.220.0.99`) livres para equipamentos fixos.
+> Se o seu servidor **DHCP** entrega **IPs** a partir de `10.220.0.100`, deixe os endereços iniciais (ex.: `10.220.0.10` a `10.220.0.99`) livres para equipamentos fixos.
 
 ---
 
@@ -42,7 +42,8 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
    * **Comment:** nome do equipamento para identificação.
 3. Clique em **OK**.
 
-*Verificação:* Ao ligar ou reconectar o cabo de rede do equipamento, ele recebe automaticamente o IP reservado.
+{: .note }
+> Ao ligar ou reconectar o cabo de rede do equipamento, ele recebe automaticamente o IP reservado.
 
 ---
 
@@ -58,7 +59,8 @@ Quando o equipamento exige IP manual na própria interface de rede (ou quando vo
    * **Gateway:** `10.220.0.1` (IP do MikroTik na rede local)
    * **DNS:** `10.220.0.1` (ou `8.8.8.8` / `1.1.1.1`)
 
-*Verificação:* Faça um teste de `ping` a partir do equipamento para o gateway (`10.220.0.1`) e para um endereço externo (`8.8.8.8`), confirmando resposta sem perda.
+{: .tip }
+> Faça um teste de `ping` a partir do equipamento para o gateway (`10.220.0.1`) e para um endereço externo (`8.8.8.8`), confirmando resposta sem perda.
 
 ---
 
