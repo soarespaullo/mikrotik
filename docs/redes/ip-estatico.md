@@ -39,11 +39,11 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
 
 Use este método quando você quer definir o IP manualmente na própria placa de rede ou no painel do dispositivo (ex.: PC, notebook, impressora ou DVR/NVR), sem depender de o servidor DHCP entregar o endereço.
 
-### 1. Conferir os dados da rede no MikroTik
-Antes de mexer no equipamento, confira os parâmetros da sua rede no Winbox:
+### 1. Consultar a rede e escolher um IP livre no MikroTik
+Aqui você não cria reserva no DHCP — apenas consulta os dados da rede para escolher um IP que não esteja sendo distribuído automaticamente:
 1. Vá em **IP ➔ DHCP Server ➔ Networks** para ver a rede e o gateway (ex.: rede `10.220.0.0/24` e gateway `10.220.0.1`).
-2. Vá em **IP ➔ Pool** para ver a faixa de IPs automáticos (ex.: `10.220.0.100-10.220.0.254`).
-3. Escolha um IP **fora** dessa faixa automática (ex.: `10.220.0.30`) para evitar conflito com outros dispositivos.
+2. Vá em **IP ➔ Pool** e veja o intervalo de IPs automáticos (ex.: `10.220.0.100-10.220.0.254`).
+3. Escolha um IP **fora** desse intervalo (ex.: `10.220.0.30`). Como o DHCP não entrega esse endereço, outro aparelho não deve pegá-lo por engano.
 
 {: .note}
 > Você tem anotados o **IP escolhido** (ex.: `10.220.0.30`), a **máscara** (`255.255.255.0`), o **gateway** (`10.220.0.1`) e o **DNS** (`10.220.0.1`, `8.8.8.8` ou `1.1.1.1`).
