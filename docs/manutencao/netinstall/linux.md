@@ -12,13 +12,13 @@ last_modified_date: 2026-12-14 14:34
 O **netinstall-cli** é a versão de linha de comando do **Netinstall** para Linux, com funções equivalentes ao utilitário gráfico do Windows. Ele exige privilégios de `root` (`sudo`) para manipular interfaces e responder a requisições **BOOTP/Etherboot**.
 
 {: .important }
-> O uso de `-e` aplica configuração vazia após formatar o dispositivo, apagando configurações, scripts, certificados e arquivos locais. Se você não tem acesso ao roteador, a instalação limpa é o caminho indicado — tenha um backup externo (`.backup` ou `.rsc`) salvo fora do equipamento caso queira reaplicar depois.
+> O uso de `-e` aplica configuração vazia após formatar o dispositivo, apagando configurações, scripts, certificados e arquivos locais. Se você não tem acesso ao roteador, a instalação limpa é o caminho indicado — tenha um [**backup externo**](https://soarespaullo.github.io/mikrotik/docs/manutencao/backup/){: target="_blank" } (`.backup` ou `.rsc`) salvo fora do equipamento caso queira reaplicar depois.
 
 ## 📋 Pré-requisitos
 
 *  **Sistema Linux** com permissão `sudo` ou `root`.
 *  **Cabo de rede Ethernet** conectado diretamente entre a interface de rede do Linux e a **porta Ether1** (ou porta de boot/internet do modelo).
-*  **Pacotes do RouterOS (`.npk`)** correspondentes à arquitetura exata do equipamento (`arm`, `arm64`, `mmips`, `mipsbe`, `x86_64`, etc.), baixados em [**mikrotik.com/download**](https://mikrotik.com/download).
+*  **Pacotes do RouterOS (`.npk`)** correspondentes à arquitetura exata do equipamento (`arm`, `arm64`, `mmips`, `mipsbe`, `x86_64`, etc.), baixados em [**mikrotik.com/download**](https://mikrotik.com/download){: target="_blank" }.
 *  **Pacote do Netinstall para Linux** (`netinstall-[VERSION].tar.gz`) da mesma versão ou superior ao **RouterOS** que será instalado.
 
 ## 💻 1. Baixar e Extrair o Netinstall
