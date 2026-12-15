@@ -40,6 +40,7 @@ Atribua um IP estático na interface conectada ao MikroTik (substitua `eth0` pel
 sudo ip addr add 192.168.88.2/24 dev eth0
 sudo ip link set eth0 up
 ```
+
 {: .tip }
 > Evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).
 
