@@ -31,7 +31,7 @@ tar -xzf netinstall-[VERSION].tar.gz
 ```
 
 {: .tip }
-> O comando `ls` dentro da pasta extraída exibe o binário `netinstall-cli`.
+> O comando `ls` dentro da pasta extraída exibe o binário `netinstall-cli`.<br>
 > Não esqueça de dar permissão de execução: `chmod +x` netinstall-cli.
 
 ## 🌐 2. Configurar IP Fixo na Interface de Rede
@@ -44,9 +44,8 @@ sudo ip link set eth0 up
 ```
 
 {: .tip }
-> Evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).
-
-*Verificação:* `ip addr show dev eth0` exibe `192.168.88.2/24` e o estado `UP`.
+> Evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).<br>
+> `ip addr show dev eth0` exibe `192.168.88.2/24` e o estado `UP`.
 
 ## 🚀 3. Iniciar o `netinstall-cli`
 
@@ -70,7 +69,8 @@ Com o cabo já conectado na **Ether1** e na interface do Linux:
 3. Conecte a energia mantendo o botão **RESET** pressionado.
 4. Continue segurando enquanto o LED **ACT / USR** acende e pisca. **Solte o botão assim que o LED apagar** (cerca de 15 a 25 segundos após ligar; se o modelo não tiver LED ACT/USR visível, conte ~20 segundos e solte).
 
-*Verificação:* O terminal mostra `Received a BOOTP request from <MAC> (<arquitetura>)` e inicia o envio dos pacotes.
+{: . tip }
+> O terminal mostra `Received a BOOTP request from <MAC> (<arquitetura>)` e inicia o envio dos pacotes.
 
 ## ✅ 5. Acompanhar a Instalação e Finalizar
 
