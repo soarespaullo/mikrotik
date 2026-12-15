@@ -64,7 +64,9 @@ Quando o equipamento exige IP manual na própria interface de rede (ou quando vo
 
 ## ⚠️ Como Evitar Conflitos de IP
 
-* **Não use IP manual dentro da faixa dinâmica do DHCP:** se o pool entrega de `.100` a `.254` e você coloca `.120` manualmente num PC, o MikroTik pode entregar `.120` a outro aparelho e causar conflito.
-* **Atenção à troca de placa ou cabo/Wi-Fi:** a reserva por MAC vale para o adaptador de rede específico. Se trocar de placa de rede ou passar de cabo para Wi-Fi, o MAC muda e será preciso criar/ajustar a reserva.
+{: .warning }
+> **Não use IP manual dentro da faixa dinâmica do DHCP:** se o pool entrega de `.100` a `.254` e você coloca `.120` manualmente num PC, o MikroTik pode entregar `.120` a outro aparelho e causar conflito.
 
-```
+{: .warning }
+> **Atenção à troca de placa ou cabo/Wi-Fi:** a reserva por MAC vale para o adaptador de rede específico. Se trocar de placa de rede ou passar de cabo para Wi-Fi, o MAC muda e será preciso criar/ajustar a reserva.
+
