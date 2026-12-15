@@ -45,22 +45,21 @@ Antes de mexer no equipamento, confira os parâmetros da sua rede no Winbox:
 2. Vá em **IP ➔ Pool** para ver a faixa de IPs automáticos (ex.: `10.220.0.100-10.220.0.254`).
 3. Escolha um IP **fora** dessa faixa automática (ex.: `10.220.0.30`) para evitar conflito com outros dispositivos.
 
-*Verificação:* Você tem anotados o **IP escolhido** (ex.: `10.220.0.30`), a **máscara** (`255.255.255.0`), o **gateway** (`10.220.0.1`) e o **DNS** (`10.220.0.1`, `8.8.8.8` ou `1.1.1.1`).
+{: .note}
+> Você tem anotados o **IP escolhido** (ex.: `10.220.0.30`), a **máscara** (`255.255.255.0`), o **gateway** (`10.220.0.1`) e o **DNS** (`10.220.0.1`, `8.8.8.8` ou `1.1.1.1`).
 
 ### 2. Aplicar o IP manual no equipamento
-1. Abra a configuração de rede do dispositivo (no Windows: **Configurações ➔ Rede e Internet ➔ Propriedades do adaptador**; em impressoras ou DVRs: painel do aparelho ou interface web).
+1. Abra a configuração de rede do dispositivo (no Windows: **Configurações ➔ Rede e Internet ➔ Propriedades do adaptador**; em impressoras ou NVR/DVRs: painel do aparelho ou interface web).
 2. Mude o modo de **Automático (DHCP)** para **Manual / Estático**.
 3. Preencha os campos com os dados da sua rede:
    * **Endereço IP:** `10.220.0.30`
    * **Máscara de sub-rede:** `255.255.255.0`
    * **Gateway padrão:** `10.220.0.1`
-   * **Servidor DNS preferencial:** `10.220.0.1` (ou `8.8.8.8`)
+   * **Servidor DNS preferencial:** `10.220.0.1`, `1.1.1.1` (ou `8.8.8.8`)
 4. Salve ou aplique as alterações.
 
-*Verificação:* A interface de rede do equipamento passa a exibir o IP `10.220.0.30` como fixo, e você consegue acessar a rede local e a internet normalmente.
-
-{: .tip }
-> **Dica de teste:** Faça um `ping` a partir do equipamento para o gateway (`10.220.0.1`) e para um endereço externo (`8.8.8.8`), confirmando resposta sem perda de pacotes.
+{: .note }
+> A interface de rede do equipamento passa a exibir o IP `10.220.0.30` como fixo, e você consegue acessar a rede local e a internet normalmente.
 
 ---
 
