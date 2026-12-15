@@ -7,7 +7,7 @@ nav_order: 2
 last_modified_date: 2026-12-14 14:34
 ---
 
-# 🐧 Guia: Netinstall no Linux (`netinstall-cli`)
+# 🐧 Guia: Netinstall no Linux (netinstall-cli)
 
 O **netinstall-cli** é a versão de linha de comando do **Netinstall** para Linux, com funções equivalentes ao utilitário gráfico do Windows. Ele exige privilégios de `root` (`sudo`) para manipular interfaces e responder a requisições **BOOTP/Etherboot**.
 
@@ -40,7 +40,7 @@ Atribua um IP estático na interface conectada ao MikroTik (substitua `eth0` pel
 sudo ip addr add 192.168.88.2/24 dev eth0
 sudo ip link set eth0 up
 ```
-{: .tip}
+{: .tip }
 > Evite conflitos de rota desconectando VPNs ativas ou desativando interfaces que disputem a mesma faixa).
 
 *Verificação:* `ip addr show dev eth0` exibe `192.168.88.2/24` e o estado `UP`.
