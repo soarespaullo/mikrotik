@@ -30,7 +30,9 @@ wget https://download.mikrotik.com/routeros/[VERSION]/netinstall-[VERSION].tar.g
 tar -xzf netinstall-[VERSION].tar.gz
 ```
 
-*Verificação:* O comando `ls` dentro da pasta extraída exibe o binário `netinstall-cli`.
+{: .tip }
+> O comando `ls` dentro da pasta extraída exibe o binário `netinstall-cli`.
+> Não esqueça de dar permissão de execução: `chmod +x` netinstall-cli.
 
 ## 🌐 2. Configurar IP Fixo na Interface de Rede
 
