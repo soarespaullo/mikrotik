@@ -6,7 +6,7 @@ nav_order: 8
 last_modified_date: 2026-12-15 19:21
 ---
 
-# 🌐 IPv6 Básico (DHCPv6-PD & Firewall)
+# 🌐 Guia: IPv6 Básico (DHCPv6-PD & Firewall)
 
 Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6** junto ao link de internet. Diferente do IPv4, o IPv6 não depende de NAT para que os dispositivos da rede local acessem a internet — o que torna o **firewall IPv6** indispensável para não expor estações, impressoras ou servidores internos diretamente.
 
