@@ -33,34 +33,34 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
 {: .note }
 > Na aba **Leases**, a flag `D (Dynamic)` desaparece do registro e ele mantém o **IP** definido mesmo após reiniciar o equipamento ou o **MikroTik**.
 
-### Cadastrar reserva antes de o equipamento conectar
-1. Em **IP ➔ DHCP Server ➔ Leases**, clique em **`+`**.
-2. Preencha:
-   * **MAC Address:** endereço físico da placa de rede do equipamento.
-   * **Address:** IP fixo que ele deve receber (ex.: `10.220.0.20`).
-   * **Server:** selecione o servidor DHCP da rede (ex.: `dhcp1` ou a bridge correspondente).
-   * **Comment:** nome do equipamento para identificação.
-3. Clique em **OK**.
-
-{: .note }
-> Ao ligar ou reconectar o cabo de rede do equipamento, ele recebe automaticamente o IP reservado.
-
 ---
 
 ## 💻 Método 2: Configurar IP Estático Direto no Equipamento
 
-Quando o equipamento exige IP manual na própria interface de rede (ou quando você não quer depender do DHCP para aquele host):
+Use este método quando você quer definir o IP manualmente na própria placa de rede ou no painel do dispositivo (ex.: PC, notebook, impressora ou DVR/NVR), sem depender de o servidor DHCP entregar o endereço.
 
-1. Verifique a faixa do DHCP em **IP ➔ DHCP Server ➔ Networks** (ex.: rede `10.220.0.0/24`, gateway `10.220.0.1`).
-2. Garanta que o IP escolhido esteja **fora** do intervalo **Addresses to Give Out** do DHCP Server (ou reservado como **Static Lease**).
-3. No sistema/painel do equipamento (impressora, servidor, NVR, PC), configure:
-   * **IP Address:** ex.: `10.220.0.30`
-   * **Subnet Mask / Prefix:** `255.255.255.0` (ou `/24`)
-   * **Gateway:** `10.220.0.1` (IP do MikroTik na rede local)
-   * **DNS:** `10.220.0.1` (ou `8.8.8.8` / `1.1.1.1`)
+### 1. Conferir os dados da rede no MikroTik
+Antes de mexer no equipamento, confira os parâmetros da sua rede no Winbox:
+1. Vá em **IP ➔ DHCP Server ➔ Networks** para ver a rede e o gateway (ex.: rede `10.220.0.0/24` e gateway `10.220.0.1`).
+2. Vá em **IP ➔ Pool** para ver a faixa de IPs automáticos (ex.: `10.220.0.100-10.220.0.254`).
+3. Escolha um IP **fora** dessa faixa automática (ex.: `10.220.0.30`) para evitar conflito com outros dispositivos.
+
+*Verificação:* Você tem anotados o **IP escolhido** (ex.: `10.220.0.30`), a **máscara** (`255.255.255.0`), o **gateway** (`10.220.0.1`) e o **DNS** (`10.220.0.1`, `8.8.8.8` ou `1.1.1.1`).
+
+### 2. Aplicar o IP manual no equipamento
+1. Abra a configuração de rede do dispositivo (no Windows: **Configurações ➔ Rede e Internet ➔ Propriedades do adaptador**; em impressoras ou DVRs: painel do aparelho ou interface web).
+2. Mude o modo de **Automático (DHCP)** para **Manual / Estático**.
+3. Preencha os campos com os dados da sua rede:
+   * **Endereço IP:** `10.220.0.30`
+   * **Máscara de sub-rede:** `255.255.255.0`
+   * **Gateway padrão:** `10.220.0.1`
+   * **Servidor DNS preferencial:** `10.220.0.1` (ou `8.8.8.8`)
+4. Salve ou aplique as alterações.
+
+*Verificação:* A interface de rede do equipamento passa a exibir o IP `10.220.0.30` como fixo, e você consegue acessar a rede local e a internet normalmente.
 
 {: .tip }
-> Faça um teste de `ping` a partir do equipamento para o gateway (`10.220.0.1`) e para um endereço externo (`8.8.8.8`), confirmando resposta sem perda.
+> **Dica de teste:** Faça um `ping` a partir do equipamento para o gateway (`10.220.0.1`) e para um endereço externo (`8.8.8.8`), confirmando resposta sem perda de pacotes.
 
 ---
 
