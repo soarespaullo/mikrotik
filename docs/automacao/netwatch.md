@@ -50,13 +50,13 @@ Se você já seguiu o tutorial de [**Bot do Telegram**](https://soarespaullo.git
 
 **Na aba Down:**
 
-```
+```bash
 /tool fetch url="https://api.telegram.org/botTOKEN/sendMessage?chat_id=ID&text=ALERTA: Link Proxxima Caiu!" keep-result=no
 ```
 
 **Na aba Up:**
 
-```
+```bash
 /tool fetch url="https://api.telegram.org/botTOKEN/sendMessage?chat_id=ID&text=UFA: Link Proxxima Normalizado!" keep-result=no
 ```
 
