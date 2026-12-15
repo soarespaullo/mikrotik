@@ -58,7 +58,8 @@ sudo ./netinstall-cli -i eth0 -v -e routeros-[VERSION]-[architecture].npk
 * **`-e`:** Inicia o dispositivo com configuração vazia (`Will apply empty config`). Para manter a configuração existente (quando houver acesso), omita a flag `-e`.
 * **Pacotes extras:** Caso inclua pacotes adicionais (como `container` ou drivers específicos), passe-os após o `routeros-*.npk`, respeitando a mesma versão e arquitetura.
 
-*Verificação:* O terminal exibe `Waiting for Link-UP on eth0`, `Using client IP 192.168.88.3` e `Waiting for RouterBOARD...`.
+{: .tip }
+> O terminal exibe `Waiting for Link-UP on eth0`, `Using client IP 192.168.88.3` e `Waiting for RouterBOARD...`.
 
 ## 🔌 4. Colocar o MikroTik em Modo Etherboot
 
