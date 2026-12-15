@@ -95,5 +95,5 @@ Confira a arquitetura exibida na linha `Received a BOOTP request...` — ela con
 ```bash
 sudo ip addr del 192.168.88.2/24 dev eth0
 ```
-
-*Verificação:* O roteador conclui o boot e aparece disponível na rede com a versão instalada do RouterOS.
+{: .tip }
+> O roteador conclui o boot e aparece disponível na rede com a versão instalada do RouterOS.
