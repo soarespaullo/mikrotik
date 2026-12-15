@@ -26,7 +26,7 @@ O **netinstall-cli** é a versão de linha de comando do **Netinstall** para Lin
 Baixe o pacote do Netinstall para Linux e o arquivo `.npk` do **RouterOS** correspondente à arquitetura do roteador:
 
 ```bash
-wget [https://download.mikrotik.com/routeros/](https://download.mikrotik.com/routeros/)[VERSION]/netinstall-[VERSION].tar.gz
+wget https://download.mikrotik.com/routeros/[VERSION]/netinstall-[VERSION].tar.gz
 tar -xzf netinstall-[VERSION].tar.gz
 ```
 
