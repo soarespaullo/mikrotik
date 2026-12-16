@@ -13,14 +13,14 @@ Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6**
 {: .tip }
 > **Dica de arquitetura:** Comece recebendo o prefixo da operadora via **DHCPv6 Client (Prefix Delegation)**, delegue um bloco `/64` para a rede interna e aplique regras básicas de bloqueio de entrada antes de liberar o tráfego.
 
-## ⚙️ 1. Solicitar Prefixo IPv6 na WAN (DHCPv6 Client)
-
-1. No Winbox, vá em **IPv6 ➔ DHCP Client** e clique em **+**.
-2. Em **Interface**, selecione a interface de saída da internet (ex.: `ether1-link-proxxima` ou a interface PPPoE).
-3. Marque **Add Default Route** para o roteador aprender a rota padrão IPv6 da operadora.
-4. Em **Request**, deixe **prefix** marcado (e **address** se o provedor também exigir endereço WAN).
-5. Em **Pool Name**, informe um nome para o pool local, por exemplo: `pool-ipv6-lan`.
-6. Clique em **OK**.
+## ⚙️ 1. Habilitar o IPv6 e Solicitar Prefixo na WAN (DHCPv6 Client)
+1. No Winbox, vá em **IPv6 ➔ Settings**, certifique-se de que **Disable IPv6** esteja desmarcado e **Forward** esteja marcado, e clique em OK (se alterar essa chave e o **IPv6** não iniciar, reinicie a **RB**).
+2. Vá em **IPv6 ➔ DHCP Client** e clique em **+**.
+4. Em **Interface**, selecione a interface de saída da internet (ex.: `ether1-link-proxxima` ou a interface PPPoE).
+5. Marque **Add Default Route** para o roteador aprender a rota padrão IPv6 da operadora.
+6. Em **Request**, deixe **prefix** marcado (e **address** se o provedor também exigir endereço WAN).
+7. Em **Pool Name**, informe um nome para o pool local, por exemplo: `pool-ipv6-lan`.
+8. Clique em **OK**.
 
 {: .note }
 > Na janela **IPv6 ➔ DHCP Client**, o status deve mudar para `bound` e o prefixo delegado pela operadora passa a aparecer na lista.
