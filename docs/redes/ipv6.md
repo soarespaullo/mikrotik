@@ -8,7 +8,7 @@ last_modified_date: 2026-12-15 19:21
 
 # 🌐 Guia: IPv6 Básico (DHCPv6-PD & Firewall)
 
-Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6** junto ao link de internet. Diferente do IPv4, o IPv6 não depende de NAT para que os dispositivos da rede local acessem a internet — o que torna o **firewall IPv6** indispensável para não expor estações, impressoras ou servidores internos diretamente.
+Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6** junto ao link de internet. Diferente do **IPv4**, o **IPv6** não depende de **NAT** para que os dispositivos da rede local acessem a internet — o que torna o **firewall IPv6** indispensável para não expor **estações**, **impressoras** ou **servidores internos** diretamente.
 
 {: .tip }
 > **Dica de arquitetura:** Comece recebendo o prefixo da operadora via **DHCPv6 Client (Prefix Delegation)**, delegue um bloco `/64` para a rede interna e aplique regras básicas de bloqueio de entrada antes de liberar o tráfego.
@@ -34,7 +34,7 @@ Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6**
 5. Clique em **OK**.
 
 {: .note }
-> Em **IPv6 ➔ Addresses**, surge um endereço IPv6 global na interface da rede interna (sem `X`), e os computadores da rede passam a receber endereço IPv6 automaticamente.
+> **Confira o prefixo da Pool antes de criar o Address:** Antes de adicionar o endereço na interface interna, abra **IPv6 ➔ Pool** e veja o tamanho do prefixo recebido (ex.: `/68` em vez de `/64`). Use um **Prefix Length** compatível com a pool para evitar erro de tamanho e, se o prefixo for diferente de `/64`, desmarque **Advertise** no RouterOS (já que SLAAC/RA padrão exige `/64`).
 
 ## 🛡️ 3. Regras Mínimas de Firewall IPv6
 
