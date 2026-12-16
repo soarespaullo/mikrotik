@@ -34,13 +34,13 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
 > Na aba **Leases**, a flag `D (Dynamic)` desaparece do registro e ele mantém o **IP** definido mesmo após reiniciar o equipamento ou o **MikroTik**.
 
 {: .note }
-> **Por que o novo IP não funciona imediatamente?** Se você alterou o endereço de um dispositivo que já estava conectado (ex.: mudou de `10.220.0.115` para `10.220.0.15`), o campo **Active Address** continuará exibindo o **IP** antigo até que o equipamento renove o **DHCP** (ao atingir o **Lease Time** configurado). Para aplicar o novo **IP** na hora, reinicie o equipamento, desconecte/reconecte o cabo de rede (ou Wi-Fi), ou force a renovação no sistema do dispositivo (ex.: `ipconfig /renew` no Windows).
+> **Se optar por trocar o IP de um lease existente:** Ao alterar o **Address** (ex.: de `10.220.0.115` para `10.220.0.15`), o **Active Address** só muda ao vencer/renovar o **Lease Time**. Para aplicar na hora, reconecte a rede, reinicie o aparelho ou rode `ipconfig /renew` no Windows.
 
 ---
 
 ## 💻 Método 2: Configurar IP Estático Direto no Equipamento
 
-Use este método quando você quer definir o IP manualmente na própria placa de rede ou no painel do dispositivo (ex.: PC, notebook, impressora ou DVR/NVR), sem depender de o servidor DHCP entregar o endereço.
+Use este método quando você quer definir o **IP** manualmente na própria placa de rede ou no painel do dispositivo (ex.: **PC**, **Notebook**, **Impressora** ou **DVR/NVR**), sem depender de o servidor **DHCP** entregar o endereço.
 
 ### 1. Consultar a rede e escolher um IP livre no MikroTik
 Aqui você não cria reserva no DHCP — apenas consulta os dados da rede para escolher um IP que não esteja sendo distribuído automaticamente:
