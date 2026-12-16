@@ -62,7 +62,7 @@ Aqui você não cria reserva no DHCP — apenas consulta os dados da rede para e
 4. Salve ou aplique as alterações.
 
 {: .note }
-> A interface de rede do equipamento passa a exibir o IP `10.220.0.30` como fixo, e você consegue acessar a rede local e a internet normalmente.
+> **IP manual não aparece em Leases:** Quando o dispositivo usa IP fixo configurado direto na própria placa de rede, ele não solicita endereço ao servidor DHCP do MikroTik e não gera lease ativo em **IP ➔ DHCP Server ➔ Leases** (mesmo que haja reserva cadastrada). Para centralizar o controle e acompanhar o endereço em **Leases**, deixe o dispositivo em **DHCP (automático)** e use a reserva estática no **MikroTik**.
 
 ---
 
