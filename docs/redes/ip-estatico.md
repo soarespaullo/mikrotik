@@ -27,7 +27,7 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
 1. No Winbox, vá em **IP ➔ DHCP Server** e abra a aba **Leases**.
 2. Localize o dispositivo pela coluna **Address**, **MAC Address** ou **Active Host Name**.
 3. Clique com o botão direito sobre ele e selecione **Make Static**.
-4. Dê um duplo clique no item (agora marcado como estático) para ajustar o **Address** desejado (`se quiser trocar o IP`) e preencha **Comment** (ex.: `Impressora-Financeiro` ou `DVR/NVR`).
+4. Dê um duplo clique no item (agora marcado como estático) para ajustar o **Address** desejado (`se quiser trocar o IP`) e preencha **Comment** (ex.: `Impressora`,`Computador` ou `DVR/NVR`).
 5. Clique em **OK**.
 
 {: .note }
