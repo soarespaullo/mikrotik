@@ -34,7 +34,7 @@ Ideal quando você quer centralizar o controle no roteador sem mexer na configur
 > Na aba **Leases**, a flag `D (Dynamic)` desaparece do registro e ele mantém o **IP** definido mesmo após reiniciar o equipamento ou o **MikroTik**.
 
 {: .note }
-> **Se optar por trocar o IP de um lease existente:** Ao alterar o **Address** (ex.: de `10.220.0.115` para `10.220.0.15`), o **Active Address** só muda ao vencer/renovar o **Lease Time**. Para aplicar na hora, reconecte a rede, reinicie o aparelho ou rode `ipconfig /renew` no Windows.
+> `Passo 4.` **Se optar por trocar o IP de um lease existente:** Ao alterar o **Address** (ex.: de `10.220.0.115` para `10.220.0.15`), o **Active Address** só muda ao vencer/renovar o **Lease Time**. Para aplicar na hora, reconecte a rede, reinicie o aparelho ou rode `ipconfig /renew` no Windows.
 
 ---
 
