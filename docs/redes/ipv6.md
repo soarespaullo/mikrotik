@@ -56,28 +56,32 @@ Como o IPv6 não usa NAT como no IPv4, garanta que conexões não solicitadas vi
 
 ## 🧪 4. Teste de Conectividade
 
-Após configurar o DHCPv6 Client, o endereço na LAN e as regras de firewall, valide o funcionamento de ponta a ponta (do roteador até os dispositivos finais):
+Após configurar o **DHCPv6 Client**, o endereço na **LAN** e as regras de **firewall**, valide o funcionamento de ponta a ponta (do roteador até os dispositivos finais):
 
 1. **Testar saída IPv6 no próprio MikroTik:**
 
-   - Abra **Tools ➔ Ping** no Winbox (ou o terminal) e envie pacotes para um DNS público IPv6, como o do Google (`2001:4860:4860::8888`) ou da Cloudflare (`2606:4700:4700::1111`):
+   - Abra **Tools ➔ Ping** no Winbox (ou o terminal) e envie pacotes para um **DNS público IPv6**, como o do **Google** (`2001:4860:4860::8888`) ou da **Cloudflare** (`2606:4700:4700::1111`):
   
      ```bash
      /ping 2001:4860:4860::8888 count=4
      ```
-   - *Verificação:* O roteador recebe respostas (`echo reply`) com `0% packet loss`.
+     
+  {: .note }
+  > O roteador recebe respostas (`echo reply`) com `0% packet loss`.
 
 3. **Conferir o endereço IPv6 no computador da rede interna:**
    - Reconecte a interface de rede (cabo ou Wi-Fi) para renovar as configurações.
    - No **Linux**, rode `ip -6 addr show` e `ip -6 route show default`.
    - No **Windows**, abra o terminal e rode `ipconfig`.
-   - *Verificação:* Além do endereço local (`fe80::...`), o dispositivo exibe um endereço IPv6 global (`scope global`, como `2804:...`) e a rota padrão (`default via ...`).
+
+  {: .note }
+  > Além do endereço local (`fe80::...`), o dispositivo exibe um endereço IPv6 global (`scope global`, como `2804:...`) e a rota padrão (`default via ...`).
 
 4. **Validar a navegação e o IPv6 público no navegador:**
    - Acesse um dos portais de diagnóstico abaixo a partir de um computador ou celular conectado à rede:
      - [**Test-IPv6**](https://test-ipv6.com): Exibe o endereço IPv6 público detectado, o provedor (ASN) e a nota de conectividade (0 a 10).
-     - [**IPv6-Test**](https://ipv6-test.com): Mostra lado a lado o status de IPv4 e IPv6, além do servidor DNS utilizado.
-     - [**Google IPv6**](https://ipv6.google.com): Teste direto — só carrega se o roteamento e a resolução DNS via IPv6 estiverem ativos.
+     - [**ifconfig.co**](https://ifconfig.co):** Mostra o endereço IP detectado na requisição (útil para conferir se a conexão saiu por IPv6 ou IPv4).
+     - [**Google IPv6**](https://ipv6test.google.com): Teste direto — só carrega se o roteamento e a resolução DNS via IPv6 estiverem ativos.
 
 {: .note }
 > **Dica de diagnóstico:** Se o ping funcionar no MikroTik, mas os dispositivos da rede não receberem endereço IPv6 global, verifique em **IPv6 ➔ Pool** se a operadora delegou um prefixo menor que `/64` (como `/68`). Como o SLAAC/RA padrão exige `/64` para autoconfiguração na LAN, prefixos menores desabilitam o anúncio automático (`Advertise`) e exigem o uso de DHCPv6 ou a solicitação de um bloco `/64` ou `/56` junto ao provedor.
