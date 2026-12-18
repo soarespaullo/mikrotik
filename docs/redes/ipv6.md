@@ -19,7 +19,7 @@ Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6**
 4. Em **Interface**, selecione a interface de saída da internet (ex.: `ether1-link-proxxima` ou a interface `PPPoE`).
 5. Marque **Add Default Route** para o roteador aprender a rota padrão **IPv6** da operadora.
 6. Em **Request**, deixe **prefix** marcado (e **address** se o provedor também exigir endereço WAN).
-7. Em **Pool Name**, informe um nome para o pool local, por exemplo: `pool-ipv6`.
+7. Em **Pool Name**, informe um nome para o **pool local**, por exemplo: `ipv6-pool`.
 8. Em **Pool Prefix Length**, informe **64** (recomendado para permitir anúncio **SLAAC/RA** padrão na **LAN** quando o **ISP** delegar um bloco maior, como `/60 ou /56`; se o provedor não atender **64**, volte a testar o valor padrão ou ajuste conforme a delegação).
 9. Clique em **OK**.
 
@@ -29,7 +29,7 @@ Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6**
 ## 🏠 2. Configurar Endereço IPv6 na Rede Interna (LAN / Bridge)
 
 1. Vá em **IPv6 ➔ Addresses** e clique em **+**.
-2. Em **From Pool**, selecione `pool-ipv6`.
+2. Em **From Pool**, selecione `ipv6-pool`.
 3. Em **Interface**, selecione a interface/bridge da rede interna (ex.: `REDE-SWITCH`).
 4. Deixe **Advertise** marcado para que o **MikroTik** anuncie o **prefixo** e o **gateway** via **ND (Neighbor Discovery)** para os dispositivos da rede.
 5. Clique em **OK**.
