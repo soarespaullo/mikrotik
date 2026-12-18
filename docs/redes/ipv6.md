@@ -20,7 +20,8 @@ Em ambientes corporativos, muitos provedores já entregam conectividade **IPv6**
 5. Marque **Add Default Route** para o roteador aprender a rota padrão **IPv6** da operadora.
 6. Em **Request**, deixe **prefix** marcado (e **address** se o provedor também exigir endereço WAN).
 7. Em **Pool Name**, informe um nome para o pool local, por exemplo: `pool-ipv6`.
-8. Clique em **OK**.
+8. Em **Pool Prefix Length**, informe **64** (recomendado para permitir anúncio **SLAAC/RA** padrão na **LAN** quando o **ISP** delegar um bloco maior, como `/60 ou /56`; se o provedor não atender **64**, volte a testar o valor padrão ou ajuste conforme a delegação).
+9. Clique em **OK**.
 
 {: .note }
 > Na janela **IPv6 ➔ DHCP Client**, o status deve mudar para `bound` e o prefixo delegado pela operadora passa a aparecer na lista.
