@@ -4,7 +4,6 @@ title: "💾 Scripts de Backup"
 parent: "🛠️ Manutenção"
 nav_order: 1
 last_modified_date: 2026-06-13 07:15
-description: "Guia de backup e restauração no MikroTik RouterOS v7 com arquivos .backup, scripts .rsc."
 ---
 
 # 💾 Guia: Backup MikroTik (RouterOS v7)
@@ -40,7 +39,7 @@ Antes de automatizar, o `MikroTik` precisa ter permissão para enviar e-mails.
 
 Uso: Recuperação total em caso de pane no mesmo roteador.
 
-- **Via Winbox**: Vá em Files ➔ Backup. Defina um nome e uma senha.
+- **Via Winbox**: Vá em **Files ➔ Backup**. Defina um nome e uma senha.
 
 - **Via Terminal**:
 
