@@ -23,13 +23,13 @@ O **System ➔ Note** permite salvar um `texto informativo` diretamente na **Rou
 4. Clique em **OK** para salvar.
 
 ![Janela System Note no Winbox]({{ '/assets/images/winbox-system-note.png' | relative_url }})
-*Configuração da mensagem e das opções de exibição em **System ➔ Note** no Winbox.*
+*Configuração da mensagem e das opções de exibição em **System ➔ Note** no **Winbox**.*
 
 ---
 
 ## 💻 Configuração via Terminal (CLI)
 
-Se preferir aplicar rapidamente via **New Terminal** (ou incluir em um script de provisionamento):
+Se preferir aplicar rapidamente via **New Terminal** (ou incluir em um `script de provisionamento`):
 
 ```bash
 /system/note/set show-at-login=yes show-at-cli-login=yes note="ACESSO RESTRITO | Equipamento monitorado e auditado. Alteracoes nao autorizadas estao sujeitas a bloqueio e registro. Suporte: email@empresa.com.br | (00) 00000-0000"
