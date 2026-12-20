@@ -6,7 +6,7 @@ nav_order: 11
 last_modified_date: 2026-12-20 11:15
 ---
 
-# 📜 Histórico de Alterações (System History)
+# 📜 Guia: Histórico de Alterações (System History)
 {: .no_toc }
 
 O **System ➔ History** registra as alterações de configuração feitas no `RouterOS (CLI, Winbox, WebFig ou API)`, mantendo no máximo as **últimas 100 entradas**. Como o histórico fica em **memória** e é apagado no **reboot**, vale saber consultá-lo, usar `Undo/Redo` com segurança e automatizar o salvamento em um **pendrive** ou **cartão SD** direto pelo **Winbox**.
