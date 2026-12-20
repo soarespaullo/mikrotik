@@ -9,14 +9,7 @@ last_modified_date: 2026-12-20 11:15
 # 🗒️ Notas e Banner de Login (System Note)
 {: .no_toc }
 
-O **System > Note** permite salvar um texto informativo diretamente na RouterBOARD — ideal para avisos de manutenção, dados de identificação/contato da rede ou um banner de segurança exibido sempre que alguém faz login no equipamento.
-{: .fs-6 .fw-300 }
-
-## 📑 Sumário
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
+O **System ➔ Note** permite salvar um texto informativo diretamente na **RouterBOARD** — ideal para avisos de manutenção, dados de identificação/contato da rede ou um banner de segurança exibido sempre que alguém faz login no equipamento.
 
 ---
 
@@ -37,6 +30,7 @@ O **System > Note** permite salvar um texto informativo diretamente na RouterBOA
 ## 📝 Exemplos práticos para copiar
 
 ### Banner de segurança / aviso legal
+
 ```text
 ====================================================
   ACESSO RESTRITO - EQUIPAMENTO MONITORADO
