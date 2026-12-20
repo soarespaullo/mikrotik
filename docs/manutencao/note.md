@@ -29,11 +29,18 @@ O **System ➔ Note** permite salvar um `texto informativo` diretamente na **Rou
 
 ## 💻 Configuração via Terminal (CLI)
 
-Se preferir aplicar rapidamente via **New Terminal**:
+Se preferir aplicar rapidamente via **New Terminal** (ou incluir em um script de provisionamento):
 
-```bash
-/system/note/set show-at-login=yes show-at-cli-login=yes note="ACESSO RESTRITO - Suporte: noc@empresa.com"
+```routeros
+/system/note/set show-at-login=yes show-at-cli-login=yes note="ACESSO RESTRITO | Equipamento monitorado e auditado. Alteracoes nao autorizadas estao sujeitas a bloqueio e registro. Suporte: email@empresa.com.br | (00) 00000-0000"
 ```
+1. Entendendo os parâmetros
+
+*   **show-at-login=yes:** exibe a nota como banner ao fazer login (Winbox e Terminal/SSH).
+
+*  **show-at-cli-login=yes** exibe a nota em acessos via linha de comando (SSH, Telnet e Terminal).
+
+*   **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
 
 ## 🔍 Para consultar a nota atual:
 
@@ -49,18 +56,7 @@ Se preferir aplicar rapidamente via **New Terminal**:
 
 ## 📝 Modelos prontos para copiar
 
-Baixe o arquivo com todos os modelos de banner, manutenção e failover ou visualize direto no GitHub para copiar apenas o que precisar:
+Baixe o arquivo com todos os modelos de banner, manutenção e failover ou visualize direto no **GitHub** para copiar apenas o que precisar:
 
 [**📥 Baixar Modelos (.txt)**](https://raw.githubusercontent.com/soarespaullo/mikrotik/main/scripts/system-note-modelos.txt){: .btn .btn-blue target="_blank" }
 [**👁️ Visualizar Modelos no GitHub**](https://github.com/soarespaullo/mikrotik/blob/main/scripts/system-note-modelos.txt){: .btn .btn-outline target="_blank" }
-
-
-### Banner de segurança / aviso legal
-
-```text
-====================================================
-  ACESSO RESTRITO - EQUIPAMENTO MONITORADO
-  Todas as alteracoes sao registradas em log.
-  Suporte / NOC: (00) 00000-0000 | noc@empresa.com
-====================================================
-```
