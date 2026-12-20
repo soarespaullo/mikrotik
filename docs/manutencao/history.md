@@ -9,14 +9,7 @@ last_modified_date: 2026-12-20 11:15
 # 📜 Histórico de Alterações (System History)
 {: .no_toc }
 
-O **System > History** registra as alterações de configuração feitas no RouterOS (CLI, Winbox, WebFig ou API), mantendo no máximo as **últimas 100 entradas**. Como o histórico fica em memória e é apagado no reboot, vale saber consultá-lo, usar `Undo/Redo` com segurança e automatizar o salvamento em um pendrive ou cartão SD direto pelo **Winbox**.
-{: .fs-6 .fw-300 }
-
-## 📑 Sumário
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
+O **System ➔ History** registra as alterações de configuração feitas no RouterOS (CLI, Winbox, WebFig ou API), mantendo no máximo as **últimas 100 entradas**. Como o histórico fica em memória e é apagado no reboot, vale saber consultá-lo, usar `Undo/Redo` com segurança e automatizar o salvamento em um pendrive ou cartão SD direto pelo **Winbox**.
 
 ---
 
@@ -38,7 +31,7 @@ Acesse **System ➔ History**. Principais colunas:
 No **Winbox v4**, a janela **System ➔ History** exibe apenas `Find` e `Filter` na barra superior — os botões de **Undo** / **Redo** não ficam dentro dela. Acione a reversão pela barra principal do Winbox (ou via atalhos `Ctrl+Z` / `Ctrl+Y`, quando disponíveis no cliente).
 
 {: .warning }
-> **Atenção:** O `Undo` reverte a **última alteração global** reversível (não apenas a do seu usuário) e o histórico tem limite de **100 alterações**. Confira **Undo Cmds** antes de reverter e, para mudanças críticas de conexão, use **Safe Mode** na barra do Winbox (lembrando que ele também cobre até 100 alterações e desfaz tudo se a sessão cair sem liberação).
+> O `Undo` reverte a **última alteração global** reversível (não apenas a do seu usuário) e o histórico tem limite de **100 alterações**. Confira **Undo Cmds** antes de reverter e, para mudanças críticas de conexão, use **Safe Mode** na barra do Winbox (lembrando que ele também cobre até 100 alterações e desfaz tudo se a sessão cair sem liberação).
 
 ---
 
@@ -51,7 +44,7 @@ Para não perder o histórico quando a RB reiniciar — e evitar desgaste da mem
 2. Confirme o nome exato do pendrive ou cartão SD (no exemplo abaixo, `usb1`).
 
 ### 2. 📝 Crie o script de salvamento
-1. Acesse **System ➔ Scripts** e clique em **`+` (Add)**.
+1. Acesse **System ➔ Scripts** e clique em **+**.
 2. Preencha os campos:
    - **Name:** `salvar-history`
    - **Policy:** `read`, `write`, `policy`, `test`.
@@ -68,7 +61,7 @@ Para não perder o histórico quando a RB reiniciar — e evitar desgaste da mem
 > `/system/history/print detail file=usb1/history-atual`
 
 ### 3. ⏰ Agende a execução automática
-1. Acesse **System ➔ Scheduler** e clique em **`+` (Add)**.
+1. Acesse **System ➔ Scheduler** e clique em **+**.
 2. Preencha os campos:
    - **Name:** `agendar-history`
    - **Start Time:** `startup` (ou horário desejado).
