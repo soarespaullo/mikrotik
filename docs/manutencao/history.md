@@ -9,7 +9,7 @@ last_modified_date: 2026-12-20 11:15
 # 📜 Histórico de Alterações (System History)
 {: .no_toc }
 
-O **System ➔ History** registra as alterações de configuração feitas no RouterOS (CLI, Winbox, WebFig ou API), mantendo no máximo as **últimas 100 entradas**. Como o histórico fica em memória e é apagado no reboot, vale saber consultá-lo, usar `Undo/Redo` com segurança e automatizar o salvamento em um pendrive ou cartão SD direto pelo **Winbox**.
+O **System ➔ History** registra as alterações de configuração feitas no `RouterOS (CLI, Winbox, WebFig ou API)`, mantendo no máximo as **últimas 100 entradas**. Como o histórico fica em **memória** e é apagado no **reboot**, vale saber consultá-lo, usar `Undo/Redo` com segurança e automatizar o salvamento em um **pendrive** ou **cartão SD** direto pelo **Winbox**.
 
 ---
 
@@ -29,9 +29,9 @@ Acesse **System ➔ History**. Principais colunas:
 ## ↩️ Como usar Undo e Redo
 
 ![Botões Undo, Redo e Safe Mode no Winbox v4]({{ '/assets/images/winbox-undo-redo-safemode.png' | relative_url }})
-*Barra superior do Winbox v4 destacando as setas de Undo/Redo e a chave do Safe Mode.*
+*Barra superior do **Winbox** destacando as setas de `Undo/Redo` e a chave do **Safe Mode**.*
 
-Na janela **System ➔ History**, a barra superior exibe apenas `Find` e `Filter`. Os controles de reversão ficam na **barra superior principal do Winbox v4**, logo ao lado da chave seletora **Safe Mode**:
+Na janela **System ➔ History**, a barra superior exibe apenas `Find` e `Filter`. Os controles de reversão ficam na **barra superior principal do Winbox**, logo ao lado da chave seletora **Safe Mode**:
 
 - **Seta para a esquerda (Undo):** desfaz a última alteração reversível (flag `U`).
 - **Seta para a direita (Redo):** reaplica a última alteração desfeita (flag `R`).
@@ -45,7 +45,7 @@ Na janela **System ➔ History**, a barra superior exibe apenas `Find` e `Filter
 
 ## 💾 Como salvar o History em Cartão SD ou Pendrive (Winbox)
 
-Para não perder o histórico quando a RB reiniciar — e evitar desgaste da memória flash interna — exporte periodicamente para um armazenamento externo (ex.: `usb1`, `disk1` ou `sd1`).
+Para não perder o **histórico** quando a **RB reiniciar** — e evitar desgaste da **memória flash** interna — exporte periodicamente para um armazenamento externo (ex.: `usb1`, `disk1` ou `sd1`).
 
 ### 1. 🔍 Identifique o nome do disco
 1. No Winbox, acesse **System ➔ Disks** (ou **Files**).
