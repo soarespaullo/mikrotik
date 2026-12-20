@@ -9,7 +9,7 @@ last_modified_date: 2026-06-10 23:17
 # 🕵️ Guia: Neighbor Discovery (Segurança)
 {: .no_toc }
 
-O protocolo **MNDP** (MikroTik Neighbor Discovery Protocol) permite que seu roteador seja encontrado na aba *Neighbors* do Winbox. Por segurança, ele **nunca** deve estar ativo na porta da internet (WAN), apenas em interfaces seguras.
+O protocolo **MNDP** (`MikroTik Neighbor Discovery Protocol)` permite que seu roteador seja encontrado na aba **Neighbors** do **Winbox**. Por segurança, ele **nunca** deve estar ativo na porta da internet (**WAN**), apenas em interfaces seguras.
 
 ---
 
@@ -29,7 +29,7 @@ O primeiro passo é criar um `"grupo"` e dizer ao MikroTik quem faz parte dele.
 
     *   **List:** `LISTA-SEGURA`
 
-    *   **Interface:** Selecione a sua `bridge-local` (ou a *interface onde você conecta seu PC*).
+    *   **Interface:** Selecione a sua `REDE SWITCH` (ou a *interface onde você conecta seu PC*).
 
     *   Clique em **OK**.
 
