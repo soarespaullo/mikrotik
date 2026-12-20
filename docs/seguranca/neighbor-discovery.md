@@ -48,7 +48,7 @@ Agora vamos dizer ao roteador para só "falar" com quem estiver nessa lista.
 4.  Clique em **Apply** e **OK**.
 
 {: .note }
-> A partir de agora, se você conectar o cabo em qualquer porta individual (ehet2, ether3) fora da `REDE SWITCH` (ou que não esteja na LISTA-SEGURA), o **MikroTik** não aparecerá mais no **Winbox**.
+> A partir de agora, se você conectar o cabo em qualquer porta individual (**ethe2**, **ether3**) fora da `REDE SWITCH` (ou que não esteja na `LISTA-SEGURA`), o **MikroTik** não aparecerá mais no **Winbox**.
 
 ---
 
