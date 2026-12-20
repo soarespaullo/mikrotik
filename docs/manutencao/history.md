@@ -49,7 +49,7 @@ Para não perder o histórico quando a RB reiniciar — e evitar desgaste da mem
    - **Name:** `salvar-history`
    - **Policy:** `read`, `write`, `policy`, `test`.
    - **Source:** cole o código abaixo (ajuste `usb1` para o seu disco):
-     ```routeros
+     ```bash
      :local data [/system/clock/get date]
      /system/history/print detail file=("usb1/history-" . $data)
      ```
