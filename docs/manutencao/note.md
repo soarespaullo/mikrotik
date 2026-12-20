@@ -43,6 +43,26 @@ Se preferir aplicar rapidamente via **New Terminal** (ou incluir em um script de
 
 *  **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
 
+
+> **Entendendo os parâmetros**
+> - **show-at-login=yes:** exibe a nota como banner ao fazer login (`Winbox` e `Terminal/SSH`).
+> - **show-at-cli-login=yes:** exibe a nota em acessos via linha de comando (`SSH`, `Telnet` e `Terminal`).
+> - **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
+
+
+<div style="margin-left: 20px;" markdown="1">
+- **show-at-login=yes:** exibe a nota como banner ao fazer login (`Winbox` e `Terminal/SSH`).
+- **show-at-cli-login=yes:** exibe a nota em acessos via linha de comando (`SSH`, `Telnet` e `Terminal`).
+- **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
+</div>
+
+
+1. Entendendo os parâmetros
+   - **show-at-login=yes:** exibe a nota como banner ao fazer login (`Winbox` e `Terminal/SSH`).
+   - **show-at-cli-login=yes:** exibe a nota em acessos via linha de comando (`SSH`, `Telnet` e `Terminal`).
+   - **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
+
+
 ## 🔍 Para consultar a nota atual:
 
 ```bash
