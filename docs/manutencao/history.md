@@ -28,6 +28,9 @@ Acesse **System ➔ History**. Principais colunas:
 
 ## ↩️ Como usar Undo e Redo
 
+![Botões Undo, Redo e Safe Mode no Winbox v4]({{ '/assets/images/winbox-undo-redo-safemode.png' | relative_url }})
+*Barra superior do Winbox v4 destacando as setas de Undo/Redo e a chave do Safe Mode.*
+
 Na janela **System ➔ History**, a barra superior exibe apenas `Find` e `Filter`. Os controles de reversão ficam na **barra superior principal do Winbox v4**, logo ao lado da chave seletora **Safe Mode**:
 
 - **Seta para a esquerda (Undo):** desfaz a última alteração reversível (flag `U`).
