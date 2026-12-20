@@ -26,7 +26,7 @@ Este guia é a solução definitiva.
 ## 🛠️ Passo a Passo para Libertar o Acesso
 
 {: .important }
-> **Aviso Prévio:** Este procedimento exige **acesso físico** ao equipamento. Por questões de segurança, a MikroTik não permite completar a ativação de forma 100% remota.
+> Este procedimento exige **acesso físico** ao equipamento. Por questões de segurança, a **MikroTik** não permite completar a ativação de forma **100% remota**.
 
 ### 1. Verificar as permissões atuais
 Abre o Terminal no Winbox e executa:
