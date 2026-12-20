@@ -47,7 +47,13 @@ Se preferir aplicar rapidamente via **New Terminal**:
 /system/note/set show-at-login=no show-at-cli-login=no note=""
 ```
 
-## 📝 Exemplos práticos para copiar
+## 📝 Modelos prontos para copiar
+
+Baixe o arquivo com todos os modelos de banner, manutenção e failover ou visualize direto no GitHub para copiar apenas o que precisar:
+
+[**📥 Baixar Modelos (.txt)**](https://raw.githubusercontent.com/soarespaullo/mikrotik/main/scripts/system-note-modelos.txt){: .btn .btn-blue target="_blank" }
+[**👁️ Visualizar Modelos no GitHub**](https://github.com/soarespaullo/mikrotik/blob/main/scripts/system-note-modelos.txt){: .btn .btn-outline target="_blank" }
+
 
 ### Banner de segurança / aviso legal
 
