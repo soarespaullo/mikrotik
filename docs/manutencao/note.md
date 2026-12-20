@@ -23,7 +23,7 @@ O **System ➔ Note** permite salvar um `texto informativo` diretamente na **Rou
 4. Clique em **OK** para salvar.
 
 ![Janela System Note no Winbox]({{ '/assets/images/winbox-system-note.png' | relative_url }})
-*Configuração da mensagem e das opções de exibição em System ➔ Note no Winbox.*
+*Configuração da mensagem e das opções de exibição em **System ➔ Note** no Winbox.*
 
 ---
 
@@ -37,11 +37,11 @@ Se preferir aplicar rapidamente via **New Terminal** (ou incluir em um script de
 
 1. Entendendo os parâmetros
 
-*   **show-at-login=yes:** exibe a nota como banner ao fazer login (`Winbox` e `Terminal/SSH`).
+*  **show-at-login=yes:** exibe a nota como banner ao fazer login (`Winbox` e `Terminal/SSH`).
 
 *  **show-at-cli-login=yes** exibe a nota em acessos via linha de comando (`SSH`, `Telnet` e `Terminal`).
 
-*   **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
+*  **note="...":** texto da mensagem (recomenda-se manter em linha única e sem acentos para evitar quebras no terminal).
 
 ## 🔍 Para consultar a nota atual:
 
