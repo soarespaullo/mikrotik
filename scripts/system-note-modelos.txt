@@ -1,0 +1,21 @@
+RB: MikroTik | WAN1: ether1 (pppoe-link-proxxima) - distance=1 | WAN2: ether2 (DHCP Backup) - distance=2 | Failover ativo via Netwatch (8.8.8.8 / 1.1.1.1) - Nao alterar rotas FAILOVER sem validar com o NOC.
+
+
+RB: MikroTik | Dual-WAN PCC | Link A: ether1 (pppoe-link-proxxima) | Link B: ether2 (Backup) | Failover: check-gateway=ping + script de contingencia.
+
+
+ACESSO RESTRITO - MikroTik MONITORADO | Sessoes, comandos e alteracoes sao auditados. Suporte / NOC 24h: (83) 0000-0000 | noc@provedor.com.br
+
+
+RB: MikroTik | Uplink: pppoe-link-proxxima (ether1) | Gestao: vlan99 | Obs: Nao alterar bridge de gerencia remotamente sem janela tecnica.
+
+
+RB: MikroTik | Configurado por: Nome Sobrenome (Empresa) | Tel/WhatsApp: (83) 90000-0000 | E-mail: contato@empresa.com.br | Site: https://www.empresa.com.br | Descricao: Link pppoe-link-proxxima (ether1), firewall e rotas padrao ativos - em caso de duvidas ou manutencao, contatar o responsavel antes de alterar.
+
+
+MANUTENCAO ATIVA - MikroTik | Motivo: Ajuste de failover e tabela de rotas (pppoe-link-proxxima) | Responsavel: Equipe Redes | Previsao: 14:00 | Evitar reboot manual
+
+
+HOST: MikroTik | WAN: ether1 (pppoe-link-proxxima) | Funcao: Roteamento / Firewall / Testes | Obs: Confirmar antes de aplicar em producao.
+
+
