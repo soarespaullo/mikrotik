@@ -27,6 +27,26 @@ O **System ➔ Note** permite salvar um `texto informativo` diretamente na **Rou
 
 ---
 
+## 💻 Configuração via Terminal (CLI)
+
+Se preferir aplicar rapidamente via **New Terminal**:
+
+```bash
+/system/note/set show-at-login=yes show-at-cli-login=yes note="ACESSO RESTRITO - Suporte: noc@empresa.com"
+```
+
+## 🔍 Para consultar a nota atual:
+
+```bash
+/system/note/print
+```
+
+## 🧹 Para limpar a nota e desativar a exibição:
+
+```bash
+/system/note/set show-at-login=no show-at-cli-login=no note=""
+```
+
 ## 📝 Exemplos práticos para copiar
 
 ### Banner de segurança / aviso legal
