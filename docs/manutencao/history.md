@@ -28,10 +28,15 @@ Acesse **System ➔ History**. Principais colunas:
 
 ## ↩️ Como usar Undo e Redo
 
-No **Winbox v4**, a janela **System ➔ History** exibe apenas `Find` e `Filter` na barra superior — os botões de **Undo** / **Redo** não ficam dentro dela. Acione a reversão pela barra principal do Winbox (ou via atalhos `Ctrl+Z` / `Ctrl+Y`, quando disponíveis no cliente).
+Na janela **System ➔ History**, a barra superior exibe apenas `Find` e `Filter`. Os controles de reversão ficam na **barra superior principal do Winbox v4**, logo ao lado da chave seletora **Safe Mode**:
+
+- **Seta para a esquerda (Undo):** desfaz a última alteração reversível (flag `U`).
+- **Seta para a direita (Redo):** reaplica a última alteração desfeita (flag `R`).
+- **Chave seletora Safe Mode:** ao ativar, todas as alterações feitas durante a sessão recebem a flag `F` e são desfeitas automaticamente caso a conexão com a RB caia antes de você desativar a chave.
+- **Via Terminal (opcional):** você também pode usar `/undo` e `/redo` diretamente no **New Terminal**.
 
 {: .warning }
-> O `Undo` reverte a **última alteração global** reversível (não apenas a do seu usuário) e o histórico tem limite de **100 alterações**. Confira **Undo Cmds** antes de reverter e, para mudanças críticas de conexão, use **Safe Mode** na barra do Winbox (lembrando que ele também cobre até 100 alterações e desfaz tudo se a sessão cair sem liberação).
+> O **Undo** reverte a **última alteração global** reversível (não apenas a do seu usuário), e o histórico mantém no máximo as **últimas 100 alterações**. Sempre confira a coluna **Undo Cmds** em **System ➔ History** antes de clicar na seta para a esquerda.
 
 ---
 
