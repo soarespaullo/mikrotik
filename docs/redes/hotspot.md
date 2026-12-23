@@ -17,6 +17,9 @@ O **Hotspot** permite controlar o acesso à internet através de uma página de 
 
 Antes de começar, você precisa de uma interface (`física ou Bridge`) dedicada para o **Hotspot**. Não utilize a mesma `bridge da sua rede administrativa`.
 
+{: .warning }
+> O roteador conectado ao **Hotspot** deve estar em **modo Bridge / Access Point** (`com o DHCP dele desativado`) para evitar duplo **NAT**, e com o **Wi-Fi** `sem senha (aberta)` para que o cliente conecte direto na tela de login do **MikroTik**. Manter senha **WPA2/WPA3** exige dupla autenticação (`senha do Wi-Fi + login do Hotspot`).
+
 ### Criando o IP da interface do Hotspot
 1. No Winbox, acesse **IP ➔ Addresses** e clique em **+**.
 2. **Address:** Informe o IP de gateway e máscara da rede do Hotspot (ex.: `10.10.10.1/24`).
