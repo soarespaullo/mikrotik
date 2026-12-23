@@ -15,10 +15,19 @@ O **Hotspot** permite controlar o acesso à internet através de uma página de 
 
 ## 🏗️ 1. Preparação
 
-Antes de começar, você precisa de uma interface (física ou Bridge) dedicada para o Hotspot. Não utilize a mesma bridge da sua rede administrativa.
+Antes de começar, você precisa de uma interface (`física ou Bridge`) dedicada para o **Hotspot**. Não utilize a mesma `bridge da sua rede administrativa`.
+
+### Criando o IP da interface do Hotspot
+1. No Winbox, acesse **IP ➔ Addresses** e clique em **+**.
+2. **Address:** Informe o IP de gateway e máscara da rede do Hotspot (ex.: `10.10.10.1/24`).
+3. **Interface:** Selecione a interface dedicada (ex.: `ether2-rede-hotspot`).
+4. Clique em **Apply** e **OK**.
+
+{: .note }
+> Confirme que a entrada aparece ativa (sem `I` de inválida) em **IP ➔ Addresses** antes de abrir o **Hotspot Setup**.
 
 {: .important }
-> **Certifique-se** de que a interface escolhida (ex: `bridge-hotspot`) já tenha um endereço IP definido em **IP** ➔ **Addresses**.
+> **Certifique-se** de que a interface escolhida (ex: `bridge-hotspot`) já tenha um endereço IP definido em **IP** ➔ **Addresses** — o assistente do Hotspot usa esse endereço como base para o `Local Address of Network`.
 
 ---
 
