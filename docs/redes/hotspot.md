@@ -27,7 +27,7 @@ Antes de começar, você precisa de uma interface (`física ou Bridge`) dedicada
 > Confirme que a entrada aparece ativa (sem `I` de inválida) em **IP ➔ Addresses** antes de abrir o **Hotspot Setup**.
 
 {: .important }
-> **Certifique-se** de que a interface escolhida (ex: `bridge-hotspot`) já tenha um endereço IP definido em **IP** ➔ **Addresses** — o assistente do Hotspot usa esse endereço como base para o `Local Address of Network`.
+> **Certifique-se** de que a interface escolhida (ex: `ether2-rede-hotspot`) já tenha um endereço IP definido em **IP** ➔ **Addresses** — o assistente do Hotspot usa esse endereço como base para o `Local Address of Network`.
 
 ---
 
@@ -37,7 +37,7 @@ O MikroTik possui um assistente que cria todas as regras de firewall e NAT autom
 
 1. Vá em **IP** ➔ **Hotspot**.
 2. Na aba **Servers**, clique no botão **Hotspot Setup**.
-3. **Hotspot Interface:** Selecione a interface (ex: `bridge-hotspot`). Clique em **Next**.
+3. **Hotspot Interface:** Selecione a interface (ex: `ether2-rede-hotspot`). Clique em **Next**.
 4. **Local Address of Network:** Deixe o IP que já aparece. Marque **Masquerade Network**. Clique em **Next**.
 5. **Address Pool of Hotspot Network:** Range de IPs que os clientes vão receber. Clique em **Next**.
 6. **Select Certificate:** Selecione `none` (a menos que tenha um certificado SSL). Clique em **Next**.
