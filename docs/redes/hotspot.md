@@ -86,3 +86,18 @@ Por padrão, o MikroTik "lembra" do usuário via cookies. Em redes públicas, is
 Para liberar sites (como o site institucional) antes do usuário logar:
 1. Vá na aba **Walled Garden**.
 2. Clique em **+**, coloque o domínio em **Dst. Host** (ex: `*mikrotik.com*`) e **Action:** `allow`.
+
+---
+
+## 🗑️ 6. Removendo ou Desativando o Hotspot
+
+Se precisar desfazer o Hotspot sem perder o restante da RouterBoard, remova os componentes na ordem abaixo para evitar sobras de NAT, DHCP ou bloqueios na interface.
+
+1. **Remover o servidor e o perfil:** No Winbox, acesse **IP ➔ Hotspot**, remova a entrada em **Servers** (botão `-`) e, em seguida, apague o perfil correspondente em **Server Profiles**.
+2. **Limpar o DHCP e o Pool criados pelo assistente:** Vá em **IP ➔ DHCP Server** e remova o servidor criado para a interface do Hotspot; depois vá em **IP ➔ Pool** e apague o pool exclusivo do Hotspot (caso não seja usado por outra rede).
+3. **Revisar Firewall e NAT:** Acesse **IP ➔ Firewall**, confira as abas **NAT** e **Filter Rules** e remova regras criadas especificamente para o Hotspot (especialmente `masquerade` duplicado ou regras marcadas com comentário/origem do Hotspot).
+4. **Decidir sobre o IP da interface:** Se não for reutilizar a interface (ex.: `ether2-rede-hotspot`) com outra faixa, remova o endereço em **IP ➔ Addresses**.
+   - *Verificação:* Confirme que **IP ➔ Hotspot ➔ Servers** está vazio, que a interface não tem mais DHCP órfão em **IP ➔ DHCP Server** e que um dispositivo conectado à porta navega normalmente sem redirecionar para o portal captivo.
+
+{: .warning }
+> **Cuidado ao limpar Firewall e NAT:** Não apague regras genéricas do seu failover, VPN ou administração (como `fasttrack-connection` ou `established,related`). Se quiser apenas pausar sem apagar tudo, desative (`Disable`) o servidor em **IP ➔ Hotspot ➔ Servers**.
