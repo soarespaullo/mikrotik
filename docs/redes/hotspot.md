@@ -18,7 +18,7 @@ O **Hotspot** permite controlar o acesso à internet através de uma página de 
 Antes de começar, você precisa de uma interface (`física ou Bridge`) dedicada para o **Hotspot**. Não utilize a mesma `bridge da sua rede administrativa`.
 
 {: .warning }
-> O roteador conectado ao **Hotspot** deve estar em **modo Bridge / Access Point** (`com o DHCP dele desativado`) para evitar duplo **NAT**, e com o **Wi-Fi** `sem senha (aberta)` para que o cliente conecte direto na tela de login do **MikroTik**. Manter senha **WPA2/WPA3** exige dupla autenticação (`senha do Wi-Fi + login do Hotspot`).
+> O roteador conectado ao **Hotspot** deve estar em **modo Bridge / Access Point** (`com o DHCP desativado`) para evitar duplo **NAT**, e com o **Wi-Fi** `sem senha (aberta)` para que o cliente conecte direto na tela de login do **MikroTik**. Manter senha **WPA2/WPA3** exige dupla autenticação (`senha do Wi-Fi + login do Hotspot`).
 
 ### Criando o IP da interface do Hotspot
 1. No Winbox, acesse **IP ➔ Addresses** e clique em **+**.
@@ -114,7 +114,7 @@ Para liberar sites (como o site institucional) antes do usuário logar:
 Se precisar desfazer o Hotspot sem perder o restante da RouterBoard, remova os componentes na ordem abaixo para evitar sobras de NAT, DHCP ou bloqueios na interface.
 
 1. **Remover o servidor e o perfil:**
-*  No Winbox, acesse **IP ➔ Hotspot**, remova a entrada em **Servers** (botão `-`) e, em seguida, apague o perfil correspondente em **Server Profiles**.
+*  No Winbox, acesse **IP ➔ Hotspot**, remova a entrada em **Servers** (botão `Remove`) e, em seguida, apague o perfil correspondente em **Server Profiles**.
   
 2. **Limpar o DHCP e o Pool criados pelo assistente:**
 *  Vá em **IP ➔ DHCP Server** e remova o servidor criado para a interface do Hotspot; depois vá em **IP ➔ Pool** e apague o pool exclusivo do Hotspot (caso não seja usado por outra rede).
