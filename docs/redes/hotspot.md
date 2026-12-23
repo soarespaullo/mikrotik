@@ -111,7 +111,7 @@ Para liberar sites (como o site institucional) antes do usuário logar:
 
 ## 🗑️ 6. Removendo ou Desativando o Hotspot
 
-Se precisar desfazer o Hotspot sem perder o restante da RouterBoard, remova os componentes na ordem abaixo para evitar sobras de NAT, DHCP ou bloqueios na interface.
+Se precisar desfazer o **Hotspot** sem perder o restante da **RouterBoard**, remova os componentes na ordem abaixo para evitar sobras de **NAT**, **DHCP** ou bloqueios na interface.
 
 1. **Remover o servidor e o perfil:**
 *  No Winbox, acesse **IP ➔ Hotspot**, remova a entrada em **Servers** (botão `Remove`) e, em seguida, apague o perfil correspondente em **Server Profiles**.
