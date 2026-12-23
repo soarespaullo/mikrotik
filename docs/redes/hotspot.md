@@ -77,6 +77,23 @@ Para liberar o acesso de alguém manualmente:
 
 ---
 
+## ⏱️ 4.1. Tempo de Conexão, Limites e Monitoramento
+
+Para saber quanto tempo o cliente já está online, quanto falta para cair e onde fica o teto que encerra a sessão:
+
+1. **Ver sessão em andamento:** No Winbox, acesse **IP ➔ Hotspot** e abra a aba **Active**.
+   - **Uptime:** tempo que o cliente já está conectado.
+   - **Session Time Left:** tempo restante até a desconexão (quando houver limite aplicado).
+   - **Idle Time:** tempo sem atividade relevante.
+2. **Definir limite no perfil:** Em **IP ➔ Hotspot ➔ User Profiles**, abra o perfil (ex.: `perfil-10mb`) e ajuste **Session Timeout** (tempo máximo da sessão) e **Keepalive Timeout** (tolerância sem resposta).
+3. **Definir limite por cliente:** Em **IP ➔ Hotspot ➔ Users**, abra o usuário e confira **Limit Uptime** se quiser um teto individual diferente do perfil.
+4. **Confirmar quedas no histórico:** Acesse **Log** e filtre eventos do **Hotspot** para verificar encerramentos por timeout ou logout.
+
+{: .note }
+> Se você autenticar o Hotspot via **RADIUS / User Manager**, o tempo máximo de sessão também pode vir do servidor externo, sobrescrevendo o valor local do perfil.
+
+---
+
 ## 🛠️ 5. Ajustes Importantes de Segurança
 
 ### Desativar Cookies
