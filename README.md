@@ -1,9 +1,11 @@
+<div align="left">
+  <a href="https://soarespaullo.github.io/mikrotik" target="_blank"><img src="https://img.shields.io/badge/Docs-Live-green?style=for-the-badge&logo=githubpages&logoColor=white" alt="Docs Live"></a>
+  <a href="https://mikrotik.com/" target="_blank"><img src="https://img.shields.io/badge/RouterOS-v7.x-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="RouterOS"></a>
+  <a href="https://github.com/soarespaullo/mikrotik/blob/main/LICENSE" target="_blank"><img src="https://img.shields.io/badge/License-MIT-orange?style=for-the-badge" alt="Licença MIT"></a>
+  <a href="https://liberapay.com/soarespaullo/" target="_blank"><img src="https://img.shields.io/badge/Liberapay-Apoiar-F6C915?style=for-the-badge&logo=liberapay&logoColor=black" alt="Liberapay"></a>
+</div>
+
 # 🛰️ Wiki Técnica MikroTik
-
-[![GitHub Pages](https://img.shields.io/badge/Docs-Live-green?style=flat-square)](https://soarespaullo.github.io/MikroTik)
-[![RouterOS](https://img.shields.io/badge/RouterOS-v7.x-blue?style=flat-square)](https://mikrotik.com)
-[![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)](LICENSE)
-
 
 Este repositório centraliza a documentação, rotinas de automação e scripts para dispositivos MikroTik (**RouterOS v7**). Todo o conteúdo deste repositório é compilado automaticamente em uma Wiki interativa utilizando **Jekyll** e o tema **Just the Docs**.
 
