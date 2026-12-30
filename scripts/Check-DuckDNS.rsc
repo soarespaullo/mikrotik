@@ -1,7 +1,7 @@
 # --- Configurações do Usuário ---
-:local duckdomain "rb-mikrotik"
-:local ducktoken "c68lkmnj-29ae-4082-bfed-e7klkqusdfa"
-:local inetinterface "pppoe-cliente-proxxima"
+:local duckdomain "mikrotik"
+:local ducktoken "c68lkmnj-29ae-4082-biuh-e7klklmnjhd"
+:local inetinterface "pppoe-cliente"
 
 # --- Captura do IP Atual ---
 :global actualIP [/ip address get [find where interface=$inetinterface] address];
