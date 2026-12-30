@@ -31,7 +31,7 @@ O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu I
 
 ## 📜 2. Script de Atualização
 
-Este script monitora o `IP` e atualiza o servidor apenas se houver mudança, registrando o sucesso ou erro no log.
+Este **script** monitora o `IP` e atualiza o servidor apenas se houver mudança, registrando o sucesso ou erro no log.
 
 **Passo a passo:**
 
