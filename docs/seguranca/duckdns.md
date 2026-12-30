@@ -9,7 +9,7 @@ last_modified_date: 2026-06-12 23:13
 # 🦆 Guia: DNS Dinâmico com DuckDNS
 {: .no_toc }
 
-O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu IP dinâmico. Este script é robusto pois salva o status em um arquivo dentro da memória do MikroTik.
+O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu IP dinâmico. Este **script** é robusto pois salva o status em um arquivo dentro da memória do **MikroTik**.
 
 ## 🛠️ 1. Preparação no Portal DuckDNS
 
@@ -19,7 +19,10 @@ O **DuckDNS** é um serviço gratuito que permite associar um nome fixo ao seu I
 
 3. No campo `sub domain`, escolha um nome para identificar sua rede (ex: minha-empresa) e clique em `add domain`.
 
-4. Localize e copie o seu Token (*um código alfanumérico único que aparece no topo da página*). ATENÇÃO: **Não compartilhe este código**, pois ele é a "*chave*" que permite ao `MikroTik` atualizar seu `IP`.
+4. Localize e copie o seu **Token** (*um código alfanumérico único que aparece no topo da página*).
+
+{: .warning }
+> **Não compartilhe este código**, pois ele é a "*chave*" que permite ao `MikroTik` atualizar seu `IP`.
 
 {: .note }
 > O `DuckDNS` não utiliza usuário e senha comuns; ele usa o sistema de `OAuth`. Isso significa que você sempre entrará clicando no ícone da rede social que escolheu no primeiro acesso.
