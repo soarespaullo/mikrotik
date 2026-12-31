@@ -3,18 +3,18 @@ layout: default
 title: "🕵️ RoMON (Acesso Indireto)"
 parent: "🛠️ Manutenção"
 nav_order: 7
-last_modified_date: 2026-06-08 18:25
+last_modified_date: 2026-12-31 10:25
 ---
 
 # 🕵️ Guia: Gerenciamento via RoMON
 
-O RoMON cria uma rede de gerenciamento independente do protocolo IP. Com ele ativado, você consegue "enxergar" e acessar via Winbox qualquer MikroTik da sua rede que também tenha o RoMON ativo, mesmo que ele não tenha IP configurado ou esteja em outra sub-rede.
+O **RoMON** cria uma rede de gerenciamento independente do protocolo **IP**. Com ele ativado, você consegue "enxergar" e acessar via **Winbox** qualquer **MikroTik** da sua rede que também tenha o `RoMON ativo`, mesmo que ele não tenha **IP** configurado ou esteja em outra `sub-rede`.
 
 ---
 
 ## 🪜 1. Ativando o RoMON
 
-Você deve ativar o RoMON em **todos** os roteadores da sua rede que deseja gerenciar.
+Você deve ativar o **RoMON** em **TODOS** os roteadores da sua rede que deseja gerenciar.
 
 1.  No Winbox, vá em **Tools ➔ RoMON**.
 
@@ -39,7 +39,7 @@ Para acessar um roteador remoto através de um roteador vizinho:
 5.  Você verá uma lista de todos os MikroTiks da rede. Selecione o que deseja e clique em **Connect**.
 
 {: .note }
-> O RoMON é o seu "`salvador`" quando você erra uma configuração de IP ou Firewall e perde o acesso ao roteador. Se o RoMON estiver ativo, você entra por um roteador vizinho e conserta o erro sem precisar de cabo serial ou reset físico.
+> O RoMON **NÃO** dispensa autenticação. Você ainda precisará informar o `usuário e a senha` do roteador de destino para abrir a sessão. Ele ajuda a recuperar o acesso de rede quando o caminho direto (**IP/rota**) falhou, desde que o tráfego **RoMON** não tenha sido `bloqueado no firewall`.
 
 ---
 
