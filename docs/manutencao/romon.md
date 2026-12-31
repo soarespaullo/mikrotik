@@ -55,10 +55,10 @@ Para evitar exposição externa e restringir onde o **RoMON** atua:
 
 ### Ports (bloquear na WAN)
 1. No Winbox, vá em **Tools ➔ RoMON ➔ aba Ports**.
-2. Clique em **New** (ou **+**).
-3. Selecione a interface ligada ao modem/operadora (ex.: `ether1` ou `pppoe-out1`).
-4. Marque a caixa **Forbid** (`yes`).
-5. Clique em **OK**.
+2. Clique em **+**.
+3. Selecione a interface física ligada ao **modem/ONU** da operadora (ex.: `ether1`).
+5. Marque a caixa **Forbid** (`yes`).
+6. Clique em **OK**.
 
 ### Firewall na WAN (camada extra)
 1. Vá em **IP ➔ Firewall ➔ aba Filter Rules** e clique em **+**.
@@ -66,8 +66,8 @@ Para evitar exposição externa e restringir onde o **RoMON** atua:
 3. Em **Action**, selecione `drop`.
 4. Clique em **OK**.
 
-### ID
-- Gerado automaticamente a partir do MAC (em **Tools → RoMON**, campo **ID**). Não é necessário alterar.
+{: .note }
+> **ID do RoMON:** O campo **ID** fica em branco por padrão (serve apenas para sobrescrita manual), mas **Current ID** já exibe o **MAC** ativo usado na rede. Não é necessário alterar; use **`+`** apenas se quiser fixar um **ID manual**.
 
 ---
 
@@ -78,3 +78,10 @@ Para evitar exposição externa e restringir onde o **RoMON** atua:
 *   **Salto:** Acessa um rádio no topo de uma torre passando por vários outros roteadores no caminho.
 
 *   **Agilidade:** Não precisa criar rotas ou túneis apenas para acessar a gerência de um dispositivo.
+
+
+{: .highlight }
+> **❓ Por que usar o RoMON?**
+> - **Descoberta:** Encontra equipamentos sem IP configurado na rede.
+> - **Salto:** Acessa um rádio no topo de uma torre passando por vários outros roteadores no caminho.
+> - **Agilidade:** Dispensa criar rotas ou túneis apenas para acessar a gerência de um dispositivo.
