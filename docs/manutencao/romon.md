@@ -20,9 +20,15 @@ Você deve ativar o **RoMON** em **TODOS** os roteadores da sua rede que deseja 
 
 2.  Marque a caixa **Enabled**.
 
-3.  (Opcional) **Secrets:** Clique em **+** e defina uma senha global para a rede RoMON. Isso evita que vizinhos ou pessoas não autorizadas vejam seus equipamentos.
+3. (Opcional) **Secrets:** Clique em **+** e defina uma senha global (*secret*) para a sua rede **RoMON**.
 
-4.  Clique em **OK**.
+{: .warning }   
+> Você deve configurar a **mesma senha** em todos os roteadores que fazem parte dessa malha.
+
+5. Clique em **OK**.
+
+{: .note }
+> O *RoMON Secret* (em **Tools ➔ RoMON ➔ Secrets**) autentica e protege a descoberta e o tráfego entre os roteadores, evitando que equipamentos não autorizados enxerguem ou entrem na malha. Ele **não substitui** o usuário e senha de login do **Winbox/RouterOS**.
 
 ## 🔗 2. Acessando via RoMON
 
