@@ -6,7 +6,7 @@ nav_order: 13
 last_modified_date: 2026-12-31 14:07
 ---
 
-# 👥 Guia: User Manager no RouterOS (Winbox)
+# 👥 Guia: User Manager (RADIUS)
 {: .no_toc }
 
 O **User Manager** é o módulo de autenticação/gerenciamento centralizado do **MikroTik** (atuando como servidor **RADIUS** local), útil para controlar acessos de **Hotspot** (incluindo vouchers), **PPPoE**, clientes de rede e usuários administrativos sem depender exclusivamente do terminal.
@@ -48,8 +48,8 @@ Nas abas do **User Manager** no Winbox, configure na ordem:
 2. **Profiles:** crie o plano (validade, preço opcional e vínculo com a limitação).
 3. **Users:** cadastre login/senha (ou código de voucher) e associe ao **Profile** criado.
 
-### Verificação
-- Os usuários aparecem listados na aba **Users** com o perfil correspondente.
+{: .tip }
+> Os usuários aparecem listados na aba **Users** com o perfil correspondente.
 
 ---
 
