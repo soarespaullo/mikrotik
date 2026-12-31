@@ -48,11 +48,9 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 2. **Address**: `10.220.0.1/24`
 3. **Interface**: `ether5-rede-local`.
 
-
-
 ### Criar o Servidor DHCP
 1. Vá em **IP ➔ DHCP Server** e clique em **DHCP Setup**.
-2. Avance com **Next** preenchendo cada etapa na ordem:
+2. Avance com **Next** revisando os valores de cada etapa:
    * **DHCP Server Interface:** `ether5-rede-local`
    * **DHCP Address Space:** `10.220.0.0/24`
    * **Gateway for DHCP Network:** `10.220.0.1`
