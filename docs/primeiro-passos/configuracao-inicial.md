@@ -48,14 +48,17 @@ Antes de configurar a rede, identifique o seu equipamento e as portas físicas.
 2. **Address**: `10.220.0.1/24`
 3. **Interface**: `ether5-rede-local`.
 
+
+
 ### Criar o Servidor DHCP
-1. Vá em **IP** ➔ **DHCP Server** e clique no botão **DHCP Setup**.
-2. Siga o assistente:
-   * **Interface**: `ether5-rede-local`.
-   * **Gateway**: `10.220.0.1`.
-   * **Addresses to Give Out**: `10.220.0.2-10.220.0.254`.
-   * **DNS Servers**: `8.8.8.8` e `1.1.1.1`.
-   * **Lease Time**: `00:30:00`.
+1. Vá em **IP ➔ DHCP Server** e clique em **DHCP Setup**.
+2. Avance com **Next** preenchendo cada etapa na ordem:
+   * **DHCP Server Interface:** `ether5-rede-local`
+   * **DHCP Address Space:** `10.220.0.0/24`
+   * **Gateway for DHCP Network:** `10.220.0.1`
+   * **Addresses to Give Out:** `10.220.0.2-10.220.0.254`
+   * **Send DNS:** marque para habilitar o campo **DNS Server** e informe `8.8.8.8` e `1.1.1.1`
+   * **Lease Time:** `00:30:00` (clique em **Next** para concluir).
 
 {: .tip }
 > O **Lease Time** (`30 minutos`) é o tempo que o `IP` fica reservado para o dispositivo. Em redes com muita rotatividade, tempos curtos são melhores; em redes fixas, você pode aumentar para `08:00:00` (`8 horas`).
