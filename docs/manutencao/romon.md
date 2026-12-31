@@ -78,10 +78,3 @@ Para evitar exposição externa e restringir onde o **RoMON** atua:
 *   **Salto:** Acessa um rádio no topo de uma torre passando por vários outros roteadores no caminho.
 
 *   **Agilidade:** Não precisa criar rotas ou túneis apenas para acessar a gerência de um dispositivo.
-
-
-{: .highlight }
-> **❓ Por que usar o RoMON?**
-> - **Descoberta:** Encontra equipamentos sem IP configurado na rede.
-> - **Salto:** Acessa um rádio no topo de uma torre passando por vários outros roteadores no caminho.
-> - **Agilidade:** Dispensa criar rotas ou túneis apenas para acessar a gerência de um dispositivo.
