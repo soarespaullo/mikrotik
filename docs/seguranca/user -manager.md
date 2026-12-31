@@ -21,8 +21,8 @@ O **User Manager** é o módulo de autenticação/gerenciamento centralizado do 
 {: .note }
 > Se o menu **User Manager** não aparecer mesmo após o reboot, feche e abra o **Winbox** novamente para recarregar a interface do roteador.
 
-### Verificação
-- Após o reboot, o item **User Manager** aparece no menu lateral esquerdo do Winbox.
+{: .tip }
+> Após o reboot, o item **User Manager** aparece no menu lateral esquerdo do **Winbox**.
 
 ---
 
@@ -35,8 +35,8 @@ O **User Manager** é o módulo de autenticação/gerenciamento centralizado do 
 {: .important }
 > Use o mesmo **Shared Secret** tanto na aba **Routers** do User Manager quanto no cadastro do cliente **RADIUS**.
 
-### Verificação
-- O serviço fica ativo em **Settings** e a entrada aparece na aba **Routers** com IP e segredo salvos.
+{: .tip }
+> O serviço fica ativo em **Settings** e a entrada aparece na aba **Routers** com **IP** e **segredo** salvos.
 
 ---
 
