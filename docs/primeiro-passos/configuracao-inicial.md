@@ -9,7 +9,7 @@ last_modified_date: 2026-06-08 14:40
 # 🚀 Guia: Configuração Inicial do MikroTik
 {: .no_toc }
 
-Este guia aborda os passos fundamentais para tirar um MikroTik da caixa, limpar as configurações de fábrica e deixá-lo pronto para navegar com segurança e organização.
+Este guia aborda os passos fundamentais para tirar um `MikroTik da caixa`, limpar as configurações de fábrica e deixá-lo pronto para navegar com segurança e organização.
 
 ---
 
