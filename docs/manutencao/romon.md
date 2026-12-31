@@ -51,11 +51,23 @@ Para acessar um roteador remoto através de um roteador vizinho:
 
 ## 🛡️ 3. Configurações de Segurança
 
-Como o RoMON permite "saltar" de um roteador para outro, a segurança é essencial:
+Para evitar exposição externa e restringir onde o **RoMON** atua:
 
-*   **Ports:** Na janela do RoMON, você pode definir em quais interfaces o protocolo vai rodar (Aba *Ports*). **Nunca** deixe o RoMON ativo na interface ligada ao modem da operadora (WAN).
+### Ports (bloquear na WAN)
+1. No Winbox, vá em **Tools ➔ RoMON ➔ aba Ports**.
+2. Clique em **New** (ou **+**).
+3. Selecione a interface ligada ao modem/operadora (ex.: `ether1` ou `pppoe-out1`).
+4. Marque a caixa **Forbid** (`yes`).
+5. Clique em **OK**.
 
-*   **ID:** O MikroTik gera um ID baseado no MAC. Não é necessário mudar, mas é bom saber que ele identifica o rádio de forma única na rede.
+### Firewall na WAN (camada extra)
+1. Vá em **IP ➔ Firewall ➔ aba Filter Rules** e clique em **+**.
+2. Em **General**, defina: `Chain: input`, `Protocol: 17 (udp)`, `Dst. Port: 2056` e `In. Interface List: WAN`.
+3. Em **Action**, selecione `drop`.
+4. Clique em **OK**.
+
+### ID
+- Gerado automaticamente a partir do MAC (em **Tools → RoMON**, campo **ID**). Não é necessário alterar.
 
 ---
 
