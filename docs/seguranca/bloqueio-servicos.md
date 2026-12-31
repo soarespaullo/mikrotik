@@ -2,7 +2,7 @@
 layout: default
 title: "🚫 Bloqueio de Serviços"
 parent: "🔒 Segurança & Acesso"
-nav_order: 13
+nav_order: 14
 last_modified_date: 2026-06-12 23:45
 ---
 
